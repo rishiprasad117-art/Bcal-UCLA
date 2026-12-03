@@ -1,1 +1,26 @@
 Meal,Station,Food Name,Ounces,Calories,Total Fat,Saturated Fat,Trans Fat,Cholesterol,Sodium,Total Carbohydrate,Dietary Fiber,Sugars,Protein,Calcium,Iron,Potassium,is_vegetarian,is_vegan,is_halal,allergens
+All Day,SALADS,Caesar Salad,12.1,608,47.8g,9.88g,0g,51.33mg,1040.22mg,29.52g,4.77g,3.12g,18.21g,431.99mg,2.57mg,665.5mg,False,False,False,"fish,soy,gluten,wheat,dairy,eggs"
+All Day,SALADS,Antipasto Salad,15.91,702,61.19g,11.68g,0.32g,44.77mg,1575.22mg,23.27g,9.38g,6.9g,19.7g,343.27mg,2.89mg,986.25mg,True,False,False,"dairy,alcohol"
+All Day,SALADS,Butternut Squash & Cranberry Salad,13.1,583,33.23g,3.27g,0.07g,0mg,1213.56mg,69.69g,9.47g,39.91g,7.28g,199.98mg,4.01mg,1210.55mg,False,False,False,alcohol
+All Day,Salad Add-Ons,Grilled Chicken,4,165,3.34g,0.03g,0g,65.1mg,86.9mg,0.27g,0.05g,0.05g,26.08g,1.57mg,0.02mg,3.67mg,False,False,False,
+All Day,Salad Add-Ons,Grilled Salmon,4.12,245,15.94g,3.51g,0g,62.25mg,400.92mg,0.41g,0.06g,0.02g,23.19g,13.41mg,0.46mg,417.24mg,False,False,False,fish
+All Day,Salad Add-Ons,Roasted Seitan Skewer,4.28,328,21.74g,1.56g,0g,0mg,858.58mg,7.38g,0.12g,0.02g,27.31g,62.49mg,2.56mg,282.24mg,True,True,False,"soy,gluten,wheat"
+All Day,NEAPOLITAN PIZZAS,Margherita Pizza,18.23,1053,34.15g,19.32g,0g,80.4mg,2677.33mg,133.93g,5.37g,2.48g,50.53g,805.17mg,2.48mg,364.48mg,True,False,True,"soy,gluten,wheat,sesame,dairy,eggs"
+All Day,NEAPOLITAN PIZZAS,Pepperoni Pizza,19.22,946,27.57g,14.11g,0g,60.96mg,2518.01mg,136.15g,6.1g,4.14g,38.74g,663.02mg,2.67mg,378.2mg,False,False,False,"soy,gluten,wheat,sesame,dairy,eggs"
+All Day,NEAPOLITAN PIZZAS,Mozzarella Pizza,17.18,1021,34.67g,18.7g,0g,81.21mg,2667.87mg,134.14g,7.21g,2.43g,44.41g,944.34mg,4.28mg,388.59mg,False,False,False,"soy,gluten,wheat,sesame,dairy,eggs"
+All Day,NEAPOLITAN PIZZAS,Tre Funghi Pizza,17.75,1040,39.8g,19.17g,0g,90.81mg,2731.48mg,133.42g,6.39g,2.06g,37.13g,492.18mg,3.07mg,756.26mg,True,False,False,"soy,gluten,wheat,sesame,dairy,eggs"
+All Day,"""L.A."" PIZZA PIES",Chicken Pesto Pizza Pie,26.75,1582,90.68g,43.07g,0.08g,195.01mg,3413.34mg,130.11g,4.85g,2.65g,56.03g,1217.21mg,3.03mg,451.89mg,False,False,False,"gluten,wheat,dairy"
+All Day,"""L.A."" PIZZA PIES",Ortolana Vegetarian Pie,27.26,1563,78.74g,33.92g,0.08g,129.66mg,4002.74mg,149.44g,14.53g,6.72g,56.1g,1085.57mg,3.86mg,931.95mg,True,False,True,"gluten,wheat,dairy"
+All Day,PASTAS,Spaghetti Pomodoro,18.98,340,20.93g,10.28g,0g,41.64mg,1115.44mg,22.38g,2.96g,6.67g,14.53g,414.69mg,2.1mg,135.74mg,True,False,True,"gluten,wheat,dairy"
+All Day,PASTAS,Chicken Fettuccine,21.63,739,54.5g,35.31g,0.06g,201.71mg,1334.41mg,33.72g,2.82g,5.95g,18.03g,356.33mg,2.76mg,400.54mg,False,False,False,"gluten,wheat,dairy"
+All Day,PASTAS,Ricotta Rosa Baked Pasta,20.04,839,51.63g,29.08g,0.06g,479.22mg,2190.09mg,45.04g,2.84g,14.43g,50.67g,3265.89mg,3.69mg,252.76mg,True,False,True,"gluten,wheat,dairy,eggs"
+All Day,PASTAS,Vegetarian Fettucine,20.45,734,53.96g,34.83g,0.12g,199.73mg,1304.62mg,34.43g,3.59g,6.03g,17.91g,353.32mg,3.36mg,453.48mg,True,False,False,"gluten,wheat,dairy"
+All Day,SANDWICHES,Turkey Caprese Sandwich,16,719,32.65g,12.97g,0g,103.67mg,1924.56mg,59.09g,2.68g,6.49g,47.75g,411.01mg,1.5mg,792.76mg,False,False,False,"gluten,wheat,dairy"
+All Day,SANDWICHES,Mozzarella Di Bufala Sandwich,13.83,681,35.36g,16.46g,0g,67.93mg,1215.04mg,58.92g,3.06g,6.12g,30.73g,513.36mg,1.57mg,496.19mg,True,False,False,"gluten,wheat,dairy"
+All Day,SANDWICHES,Portobello Sandwich,15.52,539,29.56g,3.39g,0.04g,0.04mg,1037.68mg,58.07g,6.38g,7.79g,12.98g,138.22mg,3.56mg,988.85mg,True,False,False,"gluten,wheat"
+All Day,SANDWICHES,Italian Tuna Sandwich,15,729,39.83g,5.7g,0g,63.13mg,1737.26mg,57.77g,4.55g,6.59g,32.39g,103.98mg,2.64mg,741.59mg,False,False,False,"fish,soy,gluten,wheat,dairy,eggs,alcohol"
+All Day,Sides,Oatmeal Raisin Cookie,4.14,469,18.01g,10.21g,0g,65.01mg,227.71mg,71.42g,4.07g,34.06g,7.79g,32.21mg,2.49mg,229.98mg,True,False,True,"gluten,wheat,dairy,eggs"
+All Day,Sides,Chocolate Chip Cookie,4,482,23.08g,13.99g,0.01g,88.68mg,184.7mg,47.33g,2.84g,44.15g,7.24g,12.87mg,3.75mg,98.6mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
+All Day,Sides,Fuji Apple,5.66,102,0.29g,0g,0g,0mg,1.6mg,24.41g,3.37g,18.73g,0.32g,11.23mg,0.16mg,174.84mg,True,True,False,
+All Day,Sides,Oranges,5,67,0.17g,0.03g,0g,0mg,0mg,16.64g,3.4g,13.24g,1.33g,56.64mg,0.14mg,256.3mg,True,True,False,
+All Day,Sides,Banana,5,126,0.47g,0.16g,0g,0mg,1.42mg,32.34g,3.68g,17.32g,1.54g,7.08mg,0.37mg,506.93mg,True,True,False,

@@ -1,41 +1,41 @@
 Meal,Station,Food Name,Ounces,Calories,Total Fat,Saturated Fat,Trans Fat,Cholesterol,Sodium,Total Carbohydrate,Dietary Fiber,Sugars,Protein,Calcium,Iron,Potassium,is_vegetarian,is_vegan,is_halal,allergens
-All Day,Mon - Polpetta Italiano,Mon - Polpetta Italiano,16.65,1174,51.77g,20.34g,1.6g,159.08mg,2556.57mg,122.88g,5.05g,11.8g,53.42g,533.01mg,4.95mg,903.74mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
+All Day,Mon - Polpetta Italiano,Mon - Polpetta Italiano,16.65,1180,51.2g,20.43g,1.6g,158.42mg,2567.09mg,123.5g,5.05g,11.99g,53.94g,464.21mg,5.14mg,942.9mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
 All Day,Tue - Chicken Parmesan,Tue - Chicken Parmesan,17,1005,60.37g,24.48g,0g,126.23mg,2374.07mg,63.93g,4.53g,8.72g,61.53g,993.23mg,4.48mg,925.78mg,False,False,False,"gluten,wheat,dairy"
 All Day,Wed - Italian Sausage Sandwich,Wed - Italian Sausage Sandwich,13.48,1102,53.46g,20.02g,0.04g,122.2mg,2791.74mg,103.78g,3.44g,6.5g,48.03g,510.03mg,1.49mg,253.83mg,False,False,False,"gluten,wheat,dairy"
-All Day,Thu - Lasagna Bolognese,Thu - Lasagna Bolognese,18.74,1009,45.74g,24.97g,0.16g,161.33mg,1121.1mg,100.5g,8.45g,38.09g,49.72g,1882.47mg,5.37mg,796.22mg,False,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
+All Day,Thu - Lasagna Bolognese,Thu - Lasagna Bolognese,18.74,1008,45.74g,24.97g,0.16g,161.33mg,1121.68mg,100.5g,8.45g,38.09g,49.72g,1880.45mg,5.37mg,796.22mg,False,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
 All Day,Fri - Calzone,Fri - Calzone,12.86,969,51.69g,25.41g,0g,151.63mg,1390.39mg,73.12g,2.59g,5.29g,58.14g,1676.44mg,2.77mg,324.66mg,True,False,False,"gluten,wheat,dairy,eggs"
 All Day,Pepperoni and Cheese Calzone,Pepperoni and Cheese Calzone,13.5,1032,56.62g,29.88g,0g,181.96mg,1765.93mg,72.46g,2.45g,5.28g,63.09g,1670.55mg,2.64mg,313.62mg,False,False,False,"gluten,wheat,dairy,eggs"
 All Day,Sausage and Cheese Calzone,Sausage and Cheese Calzone,14,1042,56.39g,29.36g,0g,178.16mg,1728.1mg,74g,2.46g,6.03g,64.08g,1693.46mg,3.45mg,381.96mg,False,False,False,"gluten,wheat,dairy,eggs"
 All Day,"Chicken, Pesto, and Cheese calzone","Chicken, Pesto, and Cheese calzone",16.03,1106,56.92g,30.85g,0.05g,295.66mg,1620.17mg,74.19g,2.27g,5.27g,76g,1756.78mg,3.36mg,399.01mg,False,False,False,"gluten,wheat,dairy,eggs"
 All Day,Caesar,Caesar,7,143,6.17g,5.73g,0g,28.34mg,296.89mg,5.59g,3.57g,2.02g,24.75g,282.72mg,2.78mg,561.47mg,True,False,False,dairy
 All Day,Chicken Caesar,Chicken Caesar,8,257,8.52g,5.74g,0g,77.19mg,357.66mg,3.94g,2.4g,1.38g,43.64g,265.28mg,2.24mg,424.43mg,False,False,False,dairy
-All Day,Pollo Verdura,Pollo Verdura,12.81,340,12.45g,4.94g,0g,69.1mg,402.13mg,21.46g,7.04g,7.84g,31.59g,262.99mg,2.4mg,623.84mg,False,False,False,dairy
-All Day,Gamberetti,Gamberetti,9,424,31.03g,7.68g,0.03g,135.43mg,774.21mg,5.81g,2.63g,1.4g,35.9g,322.17mg,2.7mg,538.82mg,False,False,False,"fish,dairy"
-All Day,Mediterranean Salad,Mediterranean Salad,12.01,459,43.57g,0.14g,0g,0mg,3835.42mg,35.2g,7.11g,8.17g,6.74g,153.86mg,2.55mg,899.98mg,True,True,False,
+All Day,Pollo Verdura,Pollo Verdura,12.81,339,12.45g,4.94g,0g,69.1mg,402.13mg,21.46g,7.04g,7.84g,31.59g,262.99mg,2.4mg,623.84mg,False,False,False,dairy
+All Day,Gamberetti,Gamberetti,9,413,31.03g,7.73g,0.1g,135.43mg,774.21mg,5.81g,2.63g,1.4g,35.9g,322.17mg,2.7mg,538.82mg,False,False,False,"fish,dairy"
+All Day,Mediterranean Salad,Mediterranean Salad,12.01,459,43.57g,0.14g,0g,0mg,3835.42mg,35.2g,7.11g,8.17g,6.74g,153.86mg,2.55mg,899.98mg,True,True,False,alcohol
 All Day,Vegetarian Tagliata Salad,Vegetarian Tagliata Salad,10.5,190,9.76g,4.7g,0g,20.24mg,1178.2mg,16.61g,6.13g,4.52g,10.24g,297.51mg,2.2mg,483.75mg,True,False,False,dairy
 All Day,Insalata Di Salmone,Insalata Di Salmone,11.51,254,13.9g,3.13g,0g,54.44mg,267.45mg,8.81g,3.69g,4.08g,23.98g,92.35mg,2.67mg,1072.06mg,False,False,False,fish
-All Day,Pollo Parma,Pollo Parma,11.78,681,29.75g,13.86g,0g,111.36mg,905.07mg,48.92g,2.27g,3.44g,51.59g,670.04mg,1.34mg,433.94mg,False,False,False,"gluten,wheat,dairy"
-All Day,Florentino,Florentino,12.25,888,55.34g,11.32g,0g,116.87mg,789.95mg,46.28g,2.22g,1.77g,43.12g,353.76mg,1.18mg,290.4mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
-All Day,Tacchino,Tacchino,15.75,955,60.31g,17.99g,0g,121.38mg,1910.82mg,53.52g,4.73g,3.35g,50.31g,434.53mg,1.7mg,1011.45mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
-All Day,Campania,Campania,10.84,394,11.09g,5.44g,0g,20.34mg,564.97mg,51.95g,4.58g,5.93g,21.23g,330.92mg,1.17mg,547.89mg,True,False,False,"gluten,wheat,dairy"
+All Day,Pollo Parma,Pollo Parma,11.78,680,29.75g,13.86g,0g,111.36mg,905.5mg,48.92g,2.27g,3.44g,51.59g,668.27mg,1.34mg,433.94mg,False,False,False,"gluten,wheat,dairy"
+All Day,Florentino,Florentino,12.25,888,55.34g,11.32g,0g,116.87mg,790.4mg,46.28g,2.22g,1.77g,43.12g,352.03mg,1.18mg,290.4mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
+All Day,Tacchino,Tacchino,15.75,955,60.31g,17.99g,0g,121.38mg,1911.26mg,53.52g,4.73g,3.35g,50.31g,432.78mg,1.7mg,1011.45mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
+All Day,Campania,Campania,10.84,393,11.09g,5.47g,0g,20.34mg,565.4mg,51.95g,4.58g,5.93g,21.23g,329.16mg,1.17mg,547.89mg,True,False,False,"gluten,wheat,dairy"
 All Day,Heirloom Tomato Caprese,Heirloom Tomato Caprese,7.18,346,9.17g,5.51g,0g,22.86mg,486.51mg,49.18g,2.2g,3.86g,15.28g,46.52mg,0.98mg,253.84mg,True,False,False,"gluten,wheat,dairy"
-All Day,Pepperoni,Pepperoni,12,1031,64.04g,21.63g,0g,100.4mg,1620.54mg,70.23g,2.89g,2.41g,42.41g,552.7mg,2.24mg,237.56mg,False,False,False,"gluten,wheat,dairy"
-All Day,Formaggi,Formaggi,10.75,820,44.36g,14.02g,0g,54.85mg,892.13mg,70.42g,3.02g,2.44g,35.07g,565.28mg,2.47mg,258.51mg,True,False,False,"gluten,wheat,dairy"
-All Day,Genova,Genova,12.5,862,37.52g,19.42g,0.04g,141.05mg,1016.31mg,71.04g,2.34g,1.98g,58.28g,582.5mg,2.48mg,326.81mg,False,False,False,"gluten,wheat,dairy"
-All Day,Margherita,Margherita,12.05,826,44.4g,14.04g,0g,54.81mg,893.6mg,71.89g,3.45g,3.52g,35.24g,559.45mg,2.39mg,342.7mg,True,False,False,"gluten,wheat,dairy"
-All Day,Carnivora,Carnivora,13,915,48.67g,21.4g,0.52g,130.82mg,1770.53mg,75.26g,3.02g,3.76g,39.79g,466.06mg,2.76mg,314.8mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
-All Day,Sundried Tomato & Goat Cheese,Sundried Tomato & Goat Cheese,12,892,47.65g,15.24g,0g,65.98mg,797.09mg,82.88g,6.19g,37.92g,31.26g,464.68mg,2.01mg,216.03mg,True,False,False,"gluten,wheat,dairy"
+All Day,Pepperoni,Pepperoni,12,807,44.32g,14.08g,0.1g,54.82mg,892.56mg,70.23g,2.89g,2.41g,34.83g,549.6mg,2.24mg,237.56mg,False,False,False,"gluten,wheat,dairy"
+All Day,Formaggi,Formaggi,10.75,808,44.36g,14.08g,0.12g,54.85mg,892.89mg,70.42g,3.02g,2.44g,35.07g,562.2mg,2.47mg,258.51mg,True,False,False,"gluten,wheat,dairy"
+All Day,Genova,Genova,12.5,862,37.52g,19.42g,0.04g,141.05mg,1017.09mg,71.04g,2.34g,1.98g,58.28g,579.42mg,2.48mg,326.81mg,False,False,False,"gluten,wheat,dairy"
+All Day,Margherita,Margherita,12.05,814,44.4g,14.1g,0.1g,54.81mg,894.39mg,71.89g,3.45g,3.52g,35.24g,556.34mg,2.39mg,342.7mg,True,False,False,"gluten,wheat,dairy"
+All Day,Carnivora,Carnivora,13,782,37.47g,16.76g,0.59g,103.7mg,1216.57mg,74.45g,3.02g,3.43g,34.48g,451.92mg,2.47mg,329.05mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
+All Day,Sundried Tomato & Goat Cheese,Sundried Tomato & Goat Cheese,12,903,50.03g,17.11g,0.1g,63.05mg,869.94mg,79.86g,6.19g,36.97g,32.31g,546.06mg,2.48mg,260.82mg,True,False,False,"gluten,wheat,dairy"
 All Day,Tiramisu,Tiramisu,1.38,113,8.83g,5.62g,0.01g,70.11mg,13.47mg,10g,0.55g,7.98g,2.82g,27.94mg,0.57mg,63.77mg,True,False,False,"soy,gluten,peanuts,wheat,sesame,dairy,eggs,alcohol"
-All Day,Cheesecake,Cheesecake,3.38,329,21.77g,13g,0.01g,114.16mg,233.76mg,25.81g,0.4g,19.21g,5.75g,9.62mg,0.54mg,55.97mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
+All Day,Cheesecake,Cheesecake,3.38,329,21.73g,12.89g,0.07g,113.63mg,232.45mg,25.67g,0.4g,18.99g,5.69g,16.61mg,0.54mg,51.94mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
 All Day,Ranch Dressing,Ranch Dressing,1.96,232,24.59g,3.46g,0g,23.16mg,395.12mg,1.22g,0g,1.22g,0.84g,29.39mg,0.01mg,38.26mg,True,False,False,"soy,dairy,eggs"
 All Day,Vegan Caesar Dressing,Vegan Caesar Dressing,2.16,180,20.06g,0.01g,0g,0mg,456.64mg,5.25g,0.17g,3.38g,0.32g,10.49mg,0.16mg,79.52mg,True,True,False,"soy,gluten,wheat,alcohol"
-All Day,Balsamic Vinaigrette,Balsamic Vinaigrette,2.05,373,39.36g,2.81g,0g,0mg,393.26mg,1.23g,0.12g,0.93g,0.05g,2.29mg,0.05mg,6.25mg,True,True,False,alcohol
-All Day,Red Wine Vinaigrette,Red Wine Vinaigrette,2.02,326,34.64g,2.48g,0g,0mg,307.32mg,0.35g,0.07g,0.06g,0.06g,1.83mg,0.03mg,6.01mg,True,True,False,alcohol
+All Day,Balsamic Vinaigrette,Balsamic Vinaigrette,2.05,355,39.36g,2.91g,0.16g,0mg,393.26mg,1.23g,0.12g,0.93g,0.05g,2.29mg,0.05mg,6.25mg,True,True,False,alcohol
+All Day,Red Wine Vinaigrette,Red Wine Vinaigrette,2.02,310,34.64g,2.56g,0.14g,0mg,307.32mg,0.35g,0.07g,0.06g,0.06g,1.83mg,0.03mg,6.01mg,True,True,False,alcohol
 All Day,Salted,Salted,13.43,799,23.14g,10.31g,0.19g,41.1mg,2756.38mg,124.95g,4.91g,3.5g,21.12g,61.66mg,2.28mg,414.13mg,True,False,False,"soy,gluten,wheat,dairy"
 All Day,Jalapeno,Jalapeno,13.42,768,22.71g,9.97g,0.19g,39.64mg,1765.93mg,119.52g,5.36g,4.03g,20.28g,63.98mg,2.7mg,455.64mg,True,False,False,"soy,gluten,wheat,dairy"
 All Day,Pepperoni,Pepperoni,13.58,874,34.14g,14.36g,0.58g,64.12mg,3063.96mg,115.51g,4.54g,3.46g,24.52g,62.43mg,2.5mg,471.04mg,False,False,False,"soy,gluten,wheat,dairy"
-All Day,Marinara Sauce,Marinara Sauce,2.03,35,1.37g,0.1g,0g,0mg,62.12mg,5.13g,0.87g,2.89g,1.29g,11.63mg,0.78mg,248.86mg,True,True,False,
-All Day,Jalapeño Cheese Sauce,Jalapeño Cheese Sauce,2.03,154,12.43g,7.78g,0.01g,45.21mg,348.68mg,3.48g,0.22g,1.35g,5.4g,184.63mg,0.16mg,78.93mg,True,False,False,"gluten,wheat,dairy"
+All Day,Marinara Sauce,Marinara Sauce,2.03,35,1.37g,0.11g,0.01g,0mg,62.12mg,5.13g,0.87g,2.89g,1.29g,11.63mg,0.78mg,248.86mg,True,True,False,
+All Day,Jalapeño Cheese Sauce,Jalapeño Cheese Sauce,2.03,368,12.39g,7.78g,0.01g,45.21mg,350.71mg,3.4g,0.13g,1.27g,5.36g,185.18mg,0.09mg,71.66mg,True,False,False,"gluten,wheat,dairy"
 All Day,Purple Yam Ube,Purple Yam Ube,8,465,25.75g,15.46g,0g,90.16mg,141.69mg,54.09g,0g,51.53g,126.23g,502.34mg,0mg,0mg,True,False,False,dairy
 All Day,Caramel Sea Salt,Caramel Sea Salt,8,567,28.34g,11.34g,0g,56.68mg,198.36mg,70.84g,2.83g,73.68g,11.34g,294.71mg,0mg,382.56mg,True,False,False,dairy
 All Day,Chocolate Chip Coffee,Chocolate Chip Coffee,8,515,28.34g,20.61g,0g,90.16mg,141.69mg,54.09g,2.58g,51.53g,10.31g,291.11mg,2.58mg,2.58mg,True,False,False,"soy,gluten,wheat,dairy,eggs"
@@ -63,8 +63,8 @@ All Day,Dark Chocolate Sauce,Dark Chocolate Sauce,1,105,0.94g,0g,0g,0mg,14.1mg,2
 All Day,Gummy Bears,Gummy Bears,2,57,0g,0g,0g,0mg,11.32mg,12.45g,0g,7.92g,0.57g,2.26mg,0mg,1.13mg,False,False,False,
 All Day,Whipped Cream,Whipped Cream,1,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,False,False,
 All Day,Maraschino Cherry,Maraschino Cherry,0.03,2,0g,0g,0g,0mg,0mg,0.32g,0g,0.16g,0g,0mg,0mg,0mg,True,True,False,
-All Day,Chocolate Chip Cookie,Chocolate Chip Cookie,4,483,23.08g,13.99g,0.01g,88.68mg,191.71mg,46.82g,2.84g,43.36g,7.27g,36.53mg,3.94mg,133.9mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
-All Day,Oatmeal Raisin Cookie,Oatmeal Raisin Cookie,4.14,470,18.01g,10.21g,0g,65.01mg,234.03mg,70.97g,4.07g,33.36g,7.82g,53.69mg,2.65mg,261.85mg,True,False,True,"gluten,wheat,dairy,eggs"
+All Day,Chocolate Chip Cookie,Chocolate Chip Cookie,4,482,23.08g,13.99g,0.01g,88.68mg,184.7mg,47.33g,2.84g,44.15g,7.24g,12.87mg,3.75mg,98.6mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
+All Day,Oatmeal Raisin Cookie,Oatmeal Raisin Cookie,4.14,469,18.01g,10.21g,0g,65.01mg,227.71mg,71.42g,4.07g,34.06g,7.79g,32.21mg,2.49mg,229.98mg,True,False,True,"gluten,wheat,dairy,eggs"
 All Day,Sea Salt Kettle Chips,Sea Salt Kettle Chips,1.52,231,13g,1.5g,0g,0mg,180mg,25g,2g,0g,3g,0mg,0mg,0mg,True,True,False,
 All Day,BBQ Kettle Chips,BBQ Kettle Chips,1.5,213,12.11g,1.51g,0g,0mg,302.86mg,25.74g,1.51g,1.51g,3.03g,7.57mg,0.61mg,575.42mg,True,True,False,
 All Day,Smartfood White Cheddar Popcorn,Smartfood White Cheddar Popcorn,1.5,243,15.14g,3.03g,0g,7.57mg,302.86mg,22.71g,3.03g,3.03g,4.54g,54.51mg,0.45mg,151.43mg,True,False,False,dairy
