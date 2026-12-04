@@ -1,14 +1,14 @@
 Meal,Station,Food Name,Ounces,Calories,Total Fat,Saturated Fat,Trans Fat,Cholesterol,Sodium,Total Carbohydrate,Dietary Fiber,Sugars,Protein,Calcium,Iron,Potassium,is_vegetarian,is_vegan,is_halal,allergens
 Lunch,Sweets Station,Build Your Own Sushi Bowl,24.91,1551,35.59g,4.59g,0g,48.44mg,2003.91mg,265.56g,10.8g,14.48g,43.43g,234.71mg,4.38mg,885.17mg,False,False,False,"fish,soy,shellfish,gluten,wheat,sesame,eggs,alcohol"
 Lunch,Sweets Station,Build-Your-Own Poke Bowl,18.15,983,29.42g,3.65g,0g,46.76mg,635.13mg,146.14g,3.86g,2.73g,37.04g,82.97mg,1.29mg,727.82mg,False,False,False,"fish,soy,gluten,wheat,sesame"
-Lunch,Spice Kitchen,Japanese Tofu Cutlet Curry Bowl,9.3,522,9.91g,2.37g,0g,7.91mg,1049.95mg,92.5g,5.32g,8.25g,14.23g,60.58mg,6.67mg,273.12mg,True,False,False,"soy,gluten,wheat,sesame,dairy,eggs,alcohol"
-Lunch,Spice Kitchen,Red Pickled Ginger (Beni Shoga),1,6,0.03g,0.01g,0.01g,0mg,255.5mg,1.36g,0.73g,0g,0.09g,20.87mg,0.08mg,10.15mg,True,True,False,
-Lunch,Spice Kitchen,Sticky Rice,6,647,1.6g,0.26g,0g,0mg,17mg,139.94g,3.23g,0.09g,13.29g,37.4mg,10.71mg,45.9mg,True,True,False,
-Lunch,Spice Kitchen,Chicken Katsu Udon Noodle Bowl,23.76,657,15.83g,2.83g,0.07g,72mg,1950.32mg,93.35g,6.13g,1.28g,32.13g,38.12mg,6.13mg,275.93mg,False,False,False,"fish,soy,gluten,wheat,sesame,eggs,alcohol"
-Lunch,Stone Oven,Thai Chicken Satay Pizza,30.55,1675,98.29g,58.37g,0g,304.57mg,3874.74mg,94.83g,16.54g,8.57g,106.26g,1562.09mg,7.79mg,2297.76mg,False,False,False,"soy,gluten,peanuts,wheat,dairy"
+Lunch,Spice Kitchen,Crispy Teriyaki Salmon Belly Bowl,4.11,212,4.18g,0.93g,0g,15.56mg,1261.23mg,33.5g,1.13g,7.36g,9.99g,21.49mg,2.15mg,230.8mg,False,False,False,"fish,soy,gluten,wheat"
+Lunch,Spice Kitchen,Teriyaki Tofu Bowl,18.08,1097,15.94g,2.46g,0g,0mg,2258.49mg,197.72g,6.1g,36.75g,35.62g,62.63mg,11.33mg,139.04mg,False,False,False,"soy,gluten,wheat,alcohol"
+Lunch,Spice Kitchen,Eggplant Stir Fry,4.59,124,6.85g,0.78g,0.13g,0mg,738.93mg,9.14g,3.03g,3.82g,8.52g,289mg,1.55mg,302.8mg,True,True,False,soy
+Lunch,Stone Oven,Chicken Tikka Flatbread,14.83,1002,54.93g,25.64g,0g,143.66mg,1716.88mg,83.43g,7.36g,6.26g,42.32g,906.12mg,2.56mg,594.77mg,True,False,False,"gluten,wheat,dairy"
 Lunch,Stone Oven,Paneer and Veggie Flatbread,15.21,1065,60.91g,23.58g,0g,112.82mg,1491.05mg,97.47g,7.33g,13.41g,31.6g,702.35mg,2.67mg,521.2mg,True,False,False,"gluten,wheat,dairy"
-Lunch,Iron Grill,Dim Sum Plate Special,9.73,526,17.07g,5.27g,0g,13.07mg,871.85mg,71.43g,1.52g,13.81g,19.16g,210.91mg,3.34mg,102.26mg,False,False,False,"soy,fish,gluten,wheat,sesame,eggs,alcohol"
-Lunch,Sweets Station,Pineapple Coconut Right Side Up Cake,10,1011,54.89g,22.64g,0g,133.06mg,313.7mg,125.6g,5.58g,101.74g,6.4g,124.19mg,1.87mg,168.96mg,True,False,False,"gluten,wheat,dairy,eggs"
+Lunch,Iron Grill,Spicy Korean Chicken Wrap,12.99,926,59.61g,7.47g,0g,41.35mg,2950.06mg,85.09g,4.82g,29.64g,15.35g,162.49mg,3.17mg,595.53mg,False,False,False,"fish,soy,gluten,wheat,sesame,eggs,alcohol"
+Lunch,Iron Grill,Korean Garlic Fries,2.38,122,7.25g,1.3g,0.01g,0mg,985.63mg,14.12g,0.78g,0.05g,0.94g,14.76mg,0.22mg,182.69mg,True,True,False,
+Lunch,Sweets Station,Coconut Matcha Cream Roll,6.02,511,27.38g,16.72g,0.02g,243.8mg,147.01mg,56.35g,1.76g,40.48g,12.57g,71.07mg,1.67mg,175.22mg,True,False,False,"gluten,wheat,dairy,eggs,alcohol"
 Lunch,Sweets Station,Kimchi,1,6,0g,0g,0g,0mg,161.14mg,1.01g,0g,0g,1.01g,6.04mg,0mg,60.43mg,True,True,False,
 Lunch,Sweets Station,Seaweed Salad,1,20,0.71g,0.14g,0g,0mg,231.24mg,3.1g,1.41g,1.69g,0.28g,28.2mg,0.2mg,0mg,True,True,False,"soy,gluten,wheat,sesame"
 Lunch,Sweets Station,Edamame,,110,4.7g,0g,0g,0mg,6mg,7.6g,4.8g,2.5g,11.2g,60mg,2.1mg,482mg,False,False,False,soy
@@ -17,21 +17,23 @@ Lunch,Sweets Station,Avocado,,161,14.7g,2.1g,0g,0mg,7mg,8.5g,6.7g,0.7g,2g,12mg,0
 Lunch,Sweets Station,Shredded Red Ginger,,21,0.1g,0g,0g,0mg,906mg,4.8g,2.6g,0g,0.3g,74mg,0.3mg,36mg,False,False,False,
 Lunch,Sweets Station,Pickled Sushi Singer (White),,0,0,0,0Cholesterol,0,0,0,0,0Includes,0,0,0,0,False,False,False,
 Lunch,Sweets Station,Pickled Daikon Takuwon,2,0,0g,0g,0g,0mg,424.5mg,2.02g,0g,0g,0g,14.15mg,0mg,26.28mg,True,True,False,
-Dinner,Sweets Station,Szechuan Style Cashew Shrimp,6.14,273,19.45g,2.58g,0.02g,77.8mg,516.68mg,13.78g,2.04g,3.11g,11.94g,62.12mg,1.65mg,362.11mg,False,False,False,"soy,fish,gluten,peanuts,wheat,eggs,alcohol"
-Dinner,Sweets Station,Garlic Pepper Tofu,3.32,186,11.71g,1.32g,0.02g,0mg,673.79mg,9.55g,1.88g,0.86g,13.46g,502.21mg,2.04mg,187.61mg,True,True,False,"soy,gluten,wheat"
-Dinner,Spice Kitchen,Teriyaki Glazed Tofu Bowl,15.98,999,15.04g,2.4g,0g,0mg,1421.79mg,179.12g,6.07g,24g,32.29g,59.33mg,11.28mg,126.77mg,True,True,False,"soy,gluten,wheat,alcohol"
-Dinner,Iron Grill,Black Pepper Steak Bao Bun,7.73,461,18.68g,4.2g,0g,61.63mg,1595.57mg,54.14g,2.85g,21.75g,19.29g,60.23mg,2.43mg,196.49mg,False,False,False,"soy,fish,gluten,wheat,sesame,eggs"
-Dinner,Iron Grill,Szechuan Pepper Fries,2.03,15,0.96g,0.06g,0g,0mg,620.22mg,1.24g,0g,0g,0.13g,0.38mg,0.01mg,0.13mg,True,True,False,
+Dinner,Sweets Station,Spicy Chicken Booldak,4.05,148,5.04g,0.95g,0g,72.01mg,374.03mg,7.49g,1.39g,4.73g,16g,12.71mg,1.4mg,73.32mg,False,False,False,"soy,gluten,wheat,sesame,dairy,alcohol"
+Dinner,Sweets Station,Green Jade Delight,4.19,78,2.96g,0.3g,0g,0mg,109.18mg,10.92g,2.37g,5.92g,2.14g,64.5mg,0.96mg,153.67mg,False,False,False,"soy,gluten,wheat,sesame"
+Dinner,Spice Kitchen,Jiro Style Pork Ramen,18.51,1424,65.94g,31.9g,0g,76.17mg,4733.1mg,167.98g,6.4g,12.96g,38.35g,132.3mg,13.01mg,289.63mg,False,False,False,"dairy,gluten,eggs,wheat,soy,sesame"
+Dinner,Spice Kitchen,Vegetarian Miso Ramen,8.11,334,16.29g,7.35g,0g,99.94mg,1191.6mg,36.52g,1.95g,3.42g,9.93g,41.43mg,3.06mg,107.75mg,True,False,False,"dairy,gluten,eggs,wheat,soy"
+Dinner,Stone Oven,Chicken Kathi Roll,10.86,623,30.41g,6.49g,0.06g,172.06mg,2458.06mg,40.32g,10.43g,8.16g,45.86g,124.47mg,3.51mg,935.43mg,False,False,True,"gluten,wheat,dairy"
+Dinner,Iron Grill,Spicy Korean Pork w/ Bao Bun,14.41,1002,41.41g,6.78g,0.08g,61.71mg,945.65mg,119.29g,6.66g,21.52g,30.67g,98.71mg,5.06mg,606.19mg,False,False,False,"soy,gluten,wheat,sesame,eggs,alcohol"
+Dinner,Iron Grill,Vegetable Egg Roll,1,47,1.49g,0.17g,0g,0mg,149.29mg,6.97g,0.66g,0.66g,1g,8.63mg,0.36mg,59.72mg,True,False,False,"soy,gluten,wheat,sesame,eggs"
 Dinner,Iron Grill,Grilled Lemongrass Chili Chicken,2.99,128,5.95g,0.9g,0g,72.55mg,152.92mg,0.88g,0.01g,0.48g,15.26g,0.66mg,0.03mg,4.65mg,False,False,False,fish
-Dinner,Sweets Station,White Chocolate Chip Matcha Cookie,3,372,18.01g,11.09g,0g,65.36mg,258.54mg,46.86g,1.01g,28.13g,5.59g,34.19mg,1.32mg,55.74mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
-Dinner,Sweets Station,Coconut Tapioca,3.01,121,8.74g,7.86g,0g,0mg,0.73mg,10.29g,0g,10.29g,0g,2.66mg,0.17mg,114.07mg,True,False,False,alcohol
-Dinner,Sweets Station,Blondie w/ Walnuts,1.6,193,9.63g,6.13g,0.02g,38.6mg,50.72mg,24.38g,0.35g,17.03g,2.15g,16.94mg,0.53mg,32.7mg,True,False,False,"gluten,wheat,dairy,eggs,alcohol"
+Dinner,Sweets Station,Butter Mochi,4.07,321,8.5g,5.28g,0.01g,60.44mg,45.07mg,57.85g,0.91g,38.3g,4.13g,47.3mg,0.22mg,81.47mg,True,False,False,"dairy,eggs,alcohol"
+Dinner,Sweets Station,Indian Rice Pudding,5,182,4.66g,1.88g,0g,9.33mg,41.52mg,31.62g,0.55g,21.2g,4.38g,117.49mg,0.24mg,158.78mg,True,False,False,dairy
+Dinner,Sweets Station,Fudge Brownie,1.88,206,10.67g,6.36g,0.01g,55.5mg,64.39mg,27.38g,1.75g,19.74g,3.38g,15.7mg,1.75mg,192.96mg,True,False,False,"soy,gluten,peanuts,wheat,sesame,dairy,eggs,alcohol"
 Dinner,Sweets Station,Classic Chocolate Chip Cookie,1.3,110,1.64g,0.87g,0g,0mg,87.97mg,22.79g,0.87g,12.25g,2.31g,2.35mg,1.03mg,25.44mg,True,True,False,"soy,gluten,wheat,alcohol"
 Dinner,Sweets Station,Tropical Fruits,3,19,0.09g,0.02g,0g,0mg,4.81mg,4.45g,0.37g,3.98g,0.41g,4.53mg,0.13mg,107.26mg,True,True,False,
 Dinner,Sweets Station,Fuji Apple,5.66,102,0.29g,0g,0g,0mg,1.6mg,24.41g,3.37g,18.73g,0.32g,11.23mg,0.16mg,174.84mg,True,True,False,
 Dinner,Sweets Station,Oranges,5,67,0.17g,0.03g,0g,0mg,0mg,16.64g,3.4g,13.24g,1.33g,56.64mg,0.14mg,256.3mg,True,True,False,
 Dinner,Sweets Station,Banana,5,126,0.47g,0.16g,0g,0mg,1.42mg,32.34g,3.68g,17.32g,1.54g,7.08mg,0.37mg,506.93mg,True,True,False,
-Dinner,Sweets Station,Hot & Sour Soup,4.21,45,1.86g,0.44g,0.01g,16.36mg,341.05mg,3.53g,0.55g,0.93g,3.54g,81.77mg,0.8mg,79.62mg,False,False,False,"soy,gluten,wheat,eggs"
+Dinner,Sweets Station,Seaweed Soup,6.81,47,3.45g,0.62g,0g,6.97mg,277.21mg,1.56g,0.21g,0.1g,2.88g,17.72mg,0.31mg,44.62mg,False,False,False,"fish,soy,gluten,wheat,sesame,alcohol"
 Dinner,Sweets Station,Miso Soup,4.14,43,1.64g,0.26g,0g,0mg,557.42mg,4.21g,1.04g,0.96g,3.44g,74.51mg,0.66mg,57.81mg,True,True,False,soy
 Dinner,Sweets Station,Asian Stir Fry,2.85,88,4.04g,0.6g,0g,0mg,127.13mg,10.47g,3.04g,0g,2.53g,19.55mg,0.75mg,165.94mg,True,True,False,
 Dinner,Sweets Station,Brown Calrose Rice,2.03,105,0.77g,0.15g,0g,0mg,2.3mg,21.89g,0.98g,0g,2.16g,10.34mg,0.52mg,77.03mg,True,True,True,
