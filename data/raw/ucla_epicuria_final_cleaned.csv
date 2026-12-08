@@ -1,26 +1,26 @@
 Meal,Station,Food Name,Ounces,Calories,Total Fat,Saturated Fat,Trans Fat,Cholesterol,Sodium,Total Carbohydrate,Dietary Fiber,Sugars,Protein,Calcium,Iron,Potassium,is_vegetarian,is_vegan,is_halal,allergens
-Lunch,Psistaris,Pizzaiola Beef Sandwich,3.62,201,10.32g,3.78g,0.09g,24.12mg,428.25mg,15.31g,0.79g,0.72g,11.53g,113.46mg,0.97mg,45.85mg,False,False,False,"gluten,wheat,dairy"
-Lunch,Psistaris,"Spinach, Tomato, & Pesto Grilled Cheese Sandwich",4.86,168,1.4g,0.22g,0g,0.47mg,486.77mg,32.99g,2.11g,0.55g,5.74g,23.23mg,0.84mg,129.38mg,True,False,True,"gluten,wheat,dairy"
-Lunch,Psistaris,Lebanese Lentil & Bulgur Pilaf w/ Roasted Squash,11.21,611,7.72g,0.48g,0g,0mg,286.28mg,109.38g,16.77g,3.3g,25.83g,73.2mg,4.92mg,762.8mg,True,True,True,"gluten,wheat"
-Lunch,Psistaris,Roasted Broccoli,3.21,79,6.34g,0.47g,0g,0mg,112.26mg,4.39g,1.99g,1.25g,2.54g,41.42mg,0.76mg,276.96mg,True,True,True,
-Lunch,Psistaris,Roasted Mushrooms,2.02,18,0.73g,0.07g,0g,0mg,9.01mg,2.23g,0.74g,1.41g,1.2g,1.9mg,0.18mg,206.3mg,True,True,True,
+Lunch,Psistaris,Baharat Grilled Chicken,3.84,137,5.17g,0.96g,0.01g,46.35mg,157.81mg,13.26g,7.08g,2.35g,11.99g,252.08mg,5.98mg,376.02mg,False,False,True,dairy
+Lunch,Psistaris,Eggplant Parmesan Sandwich,5.4,160,8g,2.16g,0g,9.41mg,311.66mg,15.38g,0.87g,1.07g,8.37g,108.81mg,1.04mg,177.5mg,True,False,True,"gluten,wheat,dairy"
+Lunch,Psistaris,Greek Style Black-Eyed Pea Stew w/ Kale,6.07,87,2.27g,0.21g,0g,0mg,277.56mg,13.05g,4.15g,3.68g,3.96g,67.58mg,1.55mg,382.3mg,True,True,True,
+Lunch,Psistaris,Roasted Cumin & Coriander Carrots,2,92,9.32g,0.67g,0g,0mg,160.7mg,1.81g,0.47g,0.97g,0.18g,8.23mg,0.19mg,44.9mg,True,True,True,
+Lunch,Psistaris,Grilled Kale w/ Orange & Crushed Red Chili,2.66,47,1.93g,0.16g,0.01g,0mg,862.65mg,6.32g,2.6g,1.6g,3.05g,108.87mg,1.06mg,349.78mg,True,True,True,
 Lunch,Psistaris,Greek Salad,2.02,66,6.76g,0.02g,0g,0mg,581.13mg,4.49g,0.46g,1.2g,0.4g,7.44mg,0.14mg,90.9mg,True,True,False,alcohol
 Lunch,Psistaris,Moroccan Couscous Salad,2.02,127,6.04g,0.46g,0.01g,0mg,57.51mg,16.79g,3.43g,4.94g,2.91g,28.19mg,1.22mg,287.62mg,True,True,False,"gluten,wheat"
 Lunch,Psistaris,Three-Bean Salad,160,4920,260.35g,19.5g,0g,0mg,9331.5mg,486.24g,169.19g,102.06g,159.66g,1261.86mg,39.01mg,11567.65mg,True,True,False,
-Lunch,Alimenti,Grilled Dijon Chicken Thigh,2.19,90,4.3g,0.77g,0g,52.21mg,155.81mg,0.12g,0.04g,0g,10.96g,1.08mg,0.03mg,2.22mg,False,False,False,
-Lunch,Alimenti,Basmati Citrus Rice,3.96,431,9.36g,0.8g,0g,0mg,10.39mg,76.87g,1.73g,0.73g,7.32g,59.62mg,2.97mg,179.46mg,True,True,True,
-Lunch,Alimenti,Pesto Potato Frittata,4.49,195,12.69g,3.32g,0.04g,243.73mg,209.6mg,9.34g,0.93g,1.04g,10.47g,84.72mg,1.78mg,303.68mg,True,False,True,"dairy,eggs"
-Lunch,Alimenti,Beef Barley Soup,4,49,1.12g,0.32g,0.03g,8.4mg,51.17mg,6.24g,1.44g,1.61g,3.68g,18.54mg,0.53mg,161.67mg,False,False,True,gluten
-Lunch,Alimenti,Creamy Tomato Basil Soup,6.05,133,9.26g,6.05g,0g,37.55mg,32.99mg,10.11g,2.14g,5.45g,1.85g,21.36mg,2.01mg,517.29mg,True,False,True,dairy
+Lunch,Alimenti,"Lamb, Rice, & Swiss Chard Sauté",2.06,64,4.2g,1.53g,0g,10.52mg,297.73mg,3.31g,0.31g,1.24g,2.72g,13.3mg,0.46mg,91.42mg,False,False,True,
+Lunch,Alimenti,Herbed Rice Pilaf,3,177,1.05g,0.18g,0g,0mg,114.55mg,37.19g,1.2g,0.79g,3.53g,39.99mg,1.66mg,117.01mg,True,True,True,
+Lunch,Alimenti,Baharat Grilled Tofu,3.84,136,6.6g,0.99g,0g,0.26mg,114.11mg,15.57g,7.66g,2.35g,7.55g,248.64mg,5.59mg,257.36mg,False,False,False,"soy,dairy"
+Lunch,Alimenti,Zatar Chicken & Yam Soup,5.95,66,1.6g,0.35g,0g,21.51mg,1155.37mg,7.57g,1.64g,1.77g,5.4g,29.02mg,0.64mg,306.41mg,False,False,True,sesame
+Lunch,Alimenti,Potato Dumpling Soup,6,149,9.49g,5.95g,0.14g,27.73mg,284.21mg,13.19g,1.46g,3.23g,3.11g,68.87mg,1mg,206.57mg,True,False,False,"gluten,wheat,dairy,eggs"
 Lunch,Dolce,Snickerdoodle Cookies,1.3,141,2.36g,1.44g,0g,8.59mg,21.52mg,31.27g,2.01g,25.04g,0.86g,36.24mg,0.51mg,41.09mg,True,False,False,"gluten,wheat,dairy,eggs,alcohol"
 Lunch,Dolce,Old-Fashioned Oatmeal Raisin Cookie,1.3,152,5.87g,2.02g,0g,0mg,117.07mg,23.02g,1.26g,11.51g,2.1g,7.55mg,0.73mg,70.1mg,True,True,True,"soy,gluten,wheat"
 Lunch,Dolce,Espresso Panna Cotta,2.04,141,11.11g,7.33g,0g,45.38mg,12.47mg,6.56g,0.01g,6.45g,1.33g,29.74mg,0.02mg,71.87mg,False,False,False,dairy
 Lunch,Dolce,Chocolate & Caramel Cream Cake,1.53,209,15.06g,4.86g,0.04g,39.66mg,166.51mg,20.65g,1.13g,13.54g,2.39g,8.29mg,0.36mg,47.35mg,True,False,True,"soy,gluten,peanuts,wheat,sesame,dairy,eggs"
 Lunch,Dolce,Apple Crumble Tart,1.16,101,3.9g,1.74g,0g,3.74mg,49.42mg,14.79g,1.01g,7.83g,1.22g,5.4mg,0.38mg,25.32mg,True,False,True,"soy,gluten,wheat,dairy,eggs"
 Lunch,Dolce,Yogurt Bar,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,False,False,dairy
-Lunch,Mezze,Chicken & Sweet Tomato Saute,5.02,158,7.14g,1.24g,0.03g,83.78mg,179.94mg,4.64g,0.2g,3.73g,17.79g,12.37mg,0.92mg,258.39mg,False,False,True,
-Lunch,Mezze,Mezze Special,4,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,False,False,False,"fish,soy,shellfish,gluten,peanuts,wheat,sesame,dairy,eggs,alcohol"
-Lunch,Mezze,Lebanese Rice,3.93,172,1.62g,0.18g,0g,0mg,30.18mg,35.62g,1.26g,3.06g,3.13g,22.24mg,0.48mg,128.57mg,True,True,True,
+Lunch,Mezze,Calamari Fritto,47.04,1582,25.74g,4.4g,0g,1754.35mg,2249.08mg,157.22g,25.6g,24.67g,168.55g,374.58mg,16.54mg,3831.41mg,False,False,False,
+Lunch,Mezze,Citrus Basmati Rice,3.96,428,9.36g,0.81g,0.03g,0mg,10.39mg,76.87g,1.73g,0.73g,7.32g,59.62mg,2.97mg,179.46mg,True,True,True,
+Lunch,Mezze,Mezze Vegetarian Special,4,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,False,False,"fish,soy,shellfish,gluten,peanuts,wheat,sesame,dairy,eggs,alcohol"
 Lunch,Mezze,Focaccia,80.45,5215,115.17g,15.96g,0g,0.91mg,9458.56mg,878.94g,29.19g,4.11g,145.27g,219.39mg,11.63mg,1215.56mg,True,True,True,"gluten,wheat"
 Lunch,Mezze,Lavash Chips,1,82,2.91g,0.21g,0g,0mg,95.09mg,10.51g,0.52g,0.5g,2g,1.16mg,0.02mg,2.94mg,True,True,True,"gluten,wheat,sesame"
 Lunch,Mezze,Sun-Dried Tomato Pesto,0.98,146,12.59g,1.8g,0g,0mg,22.43mg,7.15g,3.07g,34.36g,2.06g,2.09mg,0.06mg,3.66mg,True,True,True,
@@ -30,7 +30,6 @@ Lunch,Mezze,Hummus,,10,0.63g,0.09g,0g,0mg,20.05mg,0.69g,0.18g,0.11g,0.26g,1.52mg
 Lunch,Mezze,Tzatziki,1.03,20,0.53g,0.09g,0g,1.24mg,12.08mg,1.22g,0.08g,0.9g,2.57g,29.09mg,0.06mg,46.04mg,True,False,True,dairy
 Lunch,Mezze,Muhammara (Spicy Roasted Pepper Dip),1.99,94,8.38g,0.57g,0.02g,0mg,270.41mg,3.5g,1.06g,2.08g,1.68g,4.95mg,0.43mg,104.83mg,True,True,True,
 Lunch,Mezze,Artichoke Spinach Dip,2.28,131,10.3g,6.42g,0g,33.29mg,260.16mg,4.48g,1.67g,1.13g,2.8g,6.79mg,0.17mg,121.07mg,True,False,True,dairy
-Lunch,Mezze,Cauliflower Skordalia Spread,1.21,49,3.33g,0.32g,0g,0mg,63.46mg,3.73g,1.07g,0.58g,1.5g,7.91mg,0.18mg,126.45mg,True,True,True,
 Lunch,Mezze,Smoked Mozzarella Spread,1.02,154,14.69g,3.34g,0g,18.47mg,162.66mg,1.8g,0.76g,8.6g,3.17g,64.68mg,0.01mg,8.59mg,True,False,True,"soy,dairy,eggs"
 Lunch,Mezze,Paprika Garlic Spread,1.18,231,24.01g,3.28g,0g,21.81mg,208.2mg,0.44g,0.12g,0.01g,0.09g,1.74mg,0.05mg,8.65mg,True,False,True,"soy,eggs"
 Lunch,Mezze,Tunisian Vegetable Dip,1,33,1.82g,0.23g,0g,0mg,33.19mg,4.2g,0.67g,2.4g,0.44g,9.52mg,0.27mg,70.6mg,True,True,False,
@@ -42,25 +41,26 @@ Lunch,Mezze,Dolma,2.65,94,3.75g,0.47g,0g,0mg,375mg,14.06g,3.75g,0.94g,1.88g,609.
 Lunch,Capri Pizza,Cheese Pizza,2.84,194,7.96g,2.27g,0.02g,8.47mg,413.23mg,23.16g,0.9g,0.47g,7.47g,88.05mg,0.53mg,56.88mg,True,False,True,"gluten,wheat,dairy"
 Lunch,Capri Pizza,Pepperoni Pizza,3.17,212,8.8g,4.3g,0g,22.41mg,535.59mg,23.39g,0.86g,0.44g,9.2g,128.9mg,0.53mg,47.05mg,False,False,False,"gluten,wheat,dairy"
 Lunch,Capri Pizza,Pizza Romano,3.99,231,9.54g,4.55g,0.27g,28.3mg,417.55mg,23.96g,1.04g,0.76g,11.4g,132.84mg,0.89mg,124.82mg,False,False,True,"gluten,wheat,dairy"
+Lunch,Capri Pizza,Margherita Pizza,3.49,199,8.3g,2.52g,0.02g,9.51mg,393.51mg,23.68g,1.14g,0.9g,7.47g,101.24mg,0.52mg,120.66mg,True,False,True,"gluten,wheat,dairy"
 Lunch,Capri Pizza,Caesar Salad,3,973,105.35g,11.05g,0g,43.15mg,392.62mg,1.93g,0.13g,0.31g,2.27g,11.1mg,0.26mg,54.96mg,False,False,True,"fish,soy,gluten,wheat,dairy,eggs"
 Lunch,Capri Pizza,Greek Salad,2.02,66,6.76g,0.02g,0g,0mg,581.13mg,4.49g,0.46g,1.2g,0.4g,7.44mg,0.14mg,90.9mg,True,True,False,alcohol
 Lunch,Capri Pizza,Moroccan Couscous Salad,2.02,127,6.04g,0.46g,0.01g,0mg,57.51mg,16.79g,3.43g,4.94g,2.91g,28.19mg,1.22mg,287.62mg,True,True,False,"gluten,wheat"
 Lunch,Capri Pizza,Three-Bean Salad,160,4920,260.35g,19.5g,0g,0mg,9331.5mg,486.24g,169.19g,102.06g,159.66g,1261.86mg,39.01mg,11567.65mg,True,True,False,
-Dinner,Capri,Chicken Fettuccine Alfredo,6.4,496,18.66g,10.3g,0.04g,92.75mg,254mg,60.23g,2.81g,4.06g,19.2g,38.56mg,2.86mg,173.98mg,False,False,True,"gluten,wheat,dairy"
-Dinner,Capri,Fettuccine Primavera with Garlic,6.09,432,19.7g,10.51g,0g,61.44mg,376.07mg,52.18g,3.11g,4.4g,9.88g,48.09mg,2.35mg,203.1mg,True,False,True,"gluten,wheat,dairy"
-Dinner,Psistaris,"Fried Calamari, Spinach, & Fennel Pita Sandwich",4.46,246,14.97g,2.25g,0g,72.37mg,312.45mg,18.34g,1.4g,1.38g,8.68g,61.48mg,1.16mg,283.34mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
-Dinner,Psistaris,Baharat Grilled Tofu,3.84,136,6.6g,0.99g,0g,0.26mg,114.11mg,15.57g,7.66g,2.35g,7.55g,248.64mg,5.59mg,257.36mg,False,False,False,"soy,dairy"
-Dinner,Psistaris,Carrot-Cumin Farro,4.39,157,2.28g,0.15g,0.01g,0mg,59.77mg,29.22g,5.46g,1.18g,5.98g,16.43mg,1.72mg,295.97mg,True,True,True,"gluten,wheat"
-Dinner,Psistaris,Italian Style Broccoli & Cauliflower,3.02,32,1.29g,0.15g,0g,0mg,129.37mg,4.27g,1.82g,1.43g,2.06g,29.68mg,0.55mg,262.3mg,True,True,True,
-Dinner,Psistaris,Roasted Eggplant,2.98,50,3.52g,0.27g,0.02g,0mg,296.24mg,4.72g,2.41g,2.84g,0.78g,7.87mg,0.19mg,183.81mg,True,True,True,
+Dinner,Capri,Linguine w/ Bacon & Onion,5.43,398,15.21g,3.86g,0g,37.57mg,639.29mg,52.28g,2.78g,3.06g,14.73g,7.64mg,2.34mg,31.24mg,False,False,False,"soy,gluten,wheat"
+Dinner,Capri,Rotini w/ Spinach & Pesto Sauce,6.22,453,7.79g,0.76g,0g,2.98mg,193.29mg,83.5g,4.3g,4.49g,14.77g,38.68mg,3.95mg,79.61mg,True,False,True,"gluten,wheat,dairy"
+Dinner,Psistaris,Grilled Tri Tip with Sumac,1.17,59,1.83g,0.48g,0g,13.59mg,220.05mg,3.78g,1.82g,0.06g,5.66g,39.14mg,1.34mg,252.12mg,False,False,True,
+Dinner,Psistaris,Grilled Cheese Spanakopita,2.72,128,4.44g,2.33g,0g,10.9mg,343.23mg,15.94g,1.73g,0.73g,7.25g,127.98mg,1.28mg,227.1mg,True,False,True,"gluten,wheat,dairy"
+Dinner,Psistaris,Oven Roasted Herb Potatoes,3,101,4.82g,0.37g,0g,0mg,201.81mg,12.84g,1.6g,1.03g,1.57g,12.48mg,0.7mg,363.92mg,True,True,True,
+Dinner,Psistaris,Dukkah Spiced Butternut Squash,3.49,66,2.07g,0.19g,0g,0mg,37.4mg,12.03g,2.43g,2.2g,1.66g,60.6mg,1mg,363.16mg,True,True,True,sesame
+Dinner,Psistaris,Wild Mushroom Saute,2.55,34,2.1g,0.17g,0g,0mg,66.14mg,3.03g,0.96g,1.8g,1.47g,4.11mg,0.25mg,250.4mg,True,True,True,
 Dinner,Psistaris,Greek Salad,2.02,66,6.76g,0.02g,0g,0mg,581.13mg,4.49g,0.46g,1.2g,0.4g,7.44mg,0.14mg,90.9mg,True,True,False,alcohol
 Dinner,Psistaris,Moroccan Couscous Salad,2.02,127,6.04g,0.46g,0.01g,0mg,57.51mg,16.79g,3.43g,4.94g,2.91g,28.19mg,1.22mg,287.62mg,True,True,False,"gluten,wheat"
 Dinner,Psistaris,Three-Bean Salad,160,4920,260.35g,19.5g,0g,0mg,9331.5mg,486.24g,169.19g,102.06g,159.66g,1261.86mg,39.01mg,11567.65mg,True,True,False,
-Dinner,Alimenti,Beef Ragout,6.57,296,14.77g,5.19g,0g,76.17mg,354.62mg,17.13g,4.62g,10.52g,25.03g,120.77mg,4.58mg,704.56mg,False,False,True,
-Dinner,Alimenti,Fried Spanish Style Cauliflower w/ Braised Kale,3,68,3.11g,0.37g,0g,0mg,289.83mg,8.18g,2.58g,2.14g,3.22g,67.56mg,0.93mg,324.85mg,True,True,False,
-Dinner,Alimenti,Herbed Rice Pilaf,3,177,1.05g,0.18g,0g,0mg,114.55mg,37.19g,1.2g,0.79g,3.53g,39.99mg,1.66mg,117.01mg,True,True,True,
-Dinner,Alimenti,Beef Barley Soup,4,49,1.12g,0.32g,0.03g,8.4mg,51.17mg,6.24g,1.44g,1.61g,3.68g,18.54mg,0.53mg,161.67mg,False,False,True,gluten
-Dinner,Alimenti,Creamy Tomato Basil Soup,6.05,133,9.26g,6.05g,0g,37.55mg,32.99mg,10.11g,2.14g,5.45g,1.85g,21.36mg,2.01mg,517.29mg,True,False,True,dairy
+Dinner,Alimenti,Chicken Tagine,5.2,191,12.43g,1.3g,0.01g,45.29mg,270.81mg,8.06g,1.87g,1.99g,10.89g,27.56mg,1.12mg,349.87mg,False,False,True,
+Dinner,Alimenti,Basmati Rice,1.02,45,0.08g,0.02g,0g,0mg,1.28mg,9.81g,0.16g,0.01g,0.88g,3.93mg,0.1mg,14.11mg,True,True,True,
+Dinner,Alimenti,Parmesan Tempeh w/ Yukon-Cauliflower Mash & Turnips,4.8,254,17.87g,2.68g,0g,1.18mg,88.44mg,12.44g,2.41g,1.99g,14.29g,100.37mg,2.39mg,495.95mg,True,False,False,"soy,dairy"
+Dinner,Alimenti,Zatar Chicken & Yam Soup,5.95,66,1.6g,0.35g,0g,21.51mg,1155.37mg,7.57g,1.64g,1.77g,5.4g,29.02mg,0.64mg,306.41mg,False,False,True,sesame
+Dinner,Alimenti,Potato Dumpling Soup,6,149,9.49g,5.95g,0.14g,27.73mg,284.21mg,13.19g,1.46g,3.23g,3.11g,68.87mg,1mg,206.57mg,True,False,False,"gluten,wheat,dairy,eggs"
 Dinner,Dolce,Snickerdoodle Cookies,1.3,141,2.36g,1.44g,0g,8.59mg,21.52mg,31.27g,2.01g,25.04g,0.86g,36.24mg,0.51mg,41.09mg,True,False,False,"gluten,wheat,dairy,eggs,alcohol"
 Dinner,Dolce,Old-Fashioned Oatmeal Raisin Cookie,1.3,152,5.87g,2.02g,0g,0mg,117.07mg,23.02g,1.26g,11.51g,2.1g,7.55mg,0.73mg,70.1mg,True,True,True,"soy,gluten,wheat"
 Dinner,Dolce,Espresso Panna Cotta,2.04,141,11.11g,7.33g,0g,45.38mg,12.47mg,6.56g,0.01g,6.45g,1.33g,29.74mg,0.02mg,71.87mg,False,False,False,dairy
@@ -93,7 +93,7 @@ Dinner,Mezze,Dolma,2.65,94,3.75g,0.47g,0g,0mg,375mg,14.06g,3.75g,0.94g,1.88g,609
 Dinner,Mezze,Grated Parmesan Cheese,1,95,4.7g,4.7g,0g,23.5mg,211.5mg,0g,0g,0g,9.4g,0mg,0mg,47mg,True,False,True,dairy
 Dinner,Capri Pizza,Cheese Pizza,2.84,194,7.96g,2.27g,0.02g,8.47mg,413.23mg,23.16g,0.9g,0.47g,7.47g,88.05mg,0.53mg,56.88mg,True,False,True,"gluten,wheat,dairy"
 Dinner,Capri Pizza,Pepperoni Pizza,3.17,212,8.8g,4.3g,0g,22.41mg,535.59mg,23.39g,0.86g,0.44g,9.2g,128.9mg,0.53mg,47.05mg,False,False,False,"gluten,wheat,dairy"
-Dinner,Capri Pizza,"Bacon, Spinach & Onion Pizza",3.23,232,9.55g,4.25g,0g,44.57mg,814.2mg,22.77g,1.01g,0.17g,13.29g,57.01mg,0.63mg,99.95mg,False,False,False,"gluten,wheat,dairy"
+Dinner,Capri Pizza,Smoked Chicken & Pesto Pizza,4.58,278,13.62g,3.7g,0.01g,35.55mg,421.86mg,24.98g,1.21g,1.36g,12.46g,137.42mg,0.67mg,147.62mg,False,False,True,"gluten,wheat,dairy"
 Dinner,Capri Pizza,Caesar Salad,3,973,105.35g,11.05g,0g,43.15mg,392.62mg,1.93g,0.13g,0.31g,2.27g,11.1mg,0.26mg,54.96mg,False,False,True,"fish,soy,gluten,wheat,dairy,eggs"
 Dinner,Capri Pizza,Greek Salad,2.02,66,6.76g,0.02g,0g,0mg,581.13mg,4.49g,0.46g,1.2g,0.4g,7.44mg,0.14mg,90.9mg,True,True,False,alcohol
 Dinner,Capri Pizza,Moroccan Couscous Salad,2.02,127,6.04g,0.46g,0.01g,0mg,57.51mg,16.79g,3.43g,4.94g,2.91g,28.19mg,1.22mg,287.62mg,True,True,False,"gluten,wheat"
