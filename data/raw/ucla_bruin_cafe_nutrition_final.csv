@@ -1,8 +1,5 @@
 Meal,Station,Food Name,Ounces,Calories,Total Fat,Saturated Fat,Trans Fat,Cholesterol,Sodium,Total Carbohydrate,Dietary Fiber,Sugars,Protein,Calcium,Iron,Potassium,is_vegetarian,is_vegan,is_halal,allergens
-Extended Dinner,Plain Chicken Wings,Plain Chicken Wings,9.05,482,32.11g,8.85g,0.15g,276.74mg,2113.28mg,1.46g,0.56g,0.03g,43.91g,38.65mg,1.39mg,496.74mg,False,False,False,
-Extended Dinner,Frank's RedHot® Chicken Wings,Frank's RedHot® Chicken Wings,12.09,574,38.3g,10.55g,0.17g,330.37mg,3590.89mg,1.44g,0.58g,0g,52.38g,43.96mg,1.61mg,662.69mg,False,False,False,
-Extended Dinner,Chimichurri Chicken Wing,Chimichurri Chicken Wing,12.75,837,63.64g,14.46g,0g,225.88mg,2349.39mg,5.78g,1.45g,0.9g,56.6g,99.71mg,3.83mg,143.69mg,False,False,False,
-Extended Dinner,Lemon Pepper Chicken Wings,Lemon Pepper Chicken Wings,10.55,685,50.89g,15.97g,0g,229.03mg,2073.89mg,1.47g,0.57g,0.03g,53.4g,78.52mg,2.96mg,32.08mg,False,False,False,dairy
+Extended Dinner,Croffle Chicken Sandwich,Croffle Chicken Sandwich,13.44,1050,71.49g,25.79g,0g,142.19mg,2267mg,69.74g,3.16g,10.7g,34.7g,84.64mg,2.44mg,465.84mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
 Extended Dinner,Ham & Swiss Sandwich,Ham & Swiss Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,soy,eggs"
 Extended Dinner,Roasted Turkey & Provolone Sandwich,Roasted Turkey & Provolone Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,alcohol"
 Extended Dinner,Smoky BBQ Sandwich,Smoky BBQ Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,soy"
@@ -113,8 +110,8 @@ Extended Dinner,Onion Bagel,Onion Bagel,4,320,1.34g,0g,0g,0mg,453.2mg,63.98g,2.6
 Extended Dinner,Everything Bagels,Everything Bagels,1.33,111,1.11g,0g,0g,0mg,256.56mg,21.23g,1.33g,1.77g,3.98g,44.24mg,1.28mg,35.39mg,True,True,False,"soy,gluten,wheat,sesame"
 Extended Dinner,Whole Wheat Bagel,Whole Wheat Bagel,3,211,1.49g,0g,0g,0mg,319.62mg,43.94g,4.99g,4.99g,8.99g,79.91mg,0.1mg,9.98mg,True,True,False,"soy,gluten,wheat"
 Extended Dinner,Fresh Fruit Cup,Fresh Fruit Cup,14,167,0.6g,0.12g,0g,0mg,31.74mg,42.54g,3.49g,36.03g,2.58g,35.43mg,0.99mg,717.49mg,True,True,False,
-Extended Dinner,Parfait Fresh Berry,Parfait Fresh Berry,10,138,1.11g,0.17g,0g,5.67mg,42.51mg,20.83g,5.72g,13.29g,13.06g,155.3mg,0.88mg,400.44mg,True,False,False,dairy
 Extended Dinner,Parfait Oatmeal Blueberry & Apple,Parfait Oatmeal Blueberry & Apple,11.5,455,11.83g,1.66g,0g,2.84mg,84.34mg,75.67g,11.08g,32.75g,14.7g,260.2mg,2.8mg,588.18mg,True,False,False,"gluten,dairy,alcohol"
+Extended Dinner,Parfait Fresh Berry,Parfait Fresh Berry,10,138,1.11g,0.17g,0g,5.67mg,42.51mg,20.83g,5.72g,13.29g,13.06g,155.3mg,0.88mg,400.44mg,True,False,False,dairy
 Extended Dinner,Oatmeal Raisin Cookie,Oatmeal Raisin Cookie,4.14,469,18.01g,10.21g,0g,65.01mg,227.71mg,71.42g,4.07g,34.06g,7.79g,32.21mg,2.49mg,229.98mg,True,False,True,"gluten,wheat,dairy,eggs"
 Extended Dinner,Chocolate Chip Cookie,Chocolate Chip Cookie,4,482,23.08g,13.99g,0.01g,88.68mg,184.7mg,47.33g,2.84g,44.15g,7.24g,12.87mg,3.75mg,98.6mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
 Extended Dinner,Banana,Banana,5,126,0.47g,0.16g,0g,0mg,1.42mg,32.34g,3.68g,17.32g,1.54g,7.08mg,0.37mg,506.93mg,True,True,False,
