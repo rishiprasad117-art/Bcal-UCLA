@@ -1,48 +1,48 @@
 Meal,Station,Food Name,Ounces,Calories,Total Fat,Saturated Fat,Trans Fat,Cholesterol,Sodium,Total Carbohydrate,Dietary Fiber,Sugars,Protein,Calcium,Iron,Potassium,is_vegetarian,is_vegan,is_halal,allergens
 All Day,Sides,Pumpkin Spice Waffle w/ Spiced Whip,8.62,720,41.63g,17.17g,0.02g,162.65mg,133.61mg,73.68g,5.06g,33.98g,12.26g,61.51mg,3.05mg,345.1mg,False,False,False,"gluten,wheat,dairy,eggs,alcohol"
 All Day,Sides,Craft Your Own Breakfast Skillet,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"soy,eggs"
-All Day,Sides,Croque Monsieur,12.81,707,30.61g,18.48g,0.25g,105.81mg,1787.43mg,72.44g,3.3g,5.77g,34.93g,425.3mg,1.38mg,454.93mg,True,False,False,"soy,gluten,wheat,dairy,alcohol"
-All Day,Sides,Croque Madame,13.85,751,35.29g,19.04g,0.24g,285.43mg,1747.92mg,68.33g,3.1g,5.61g,39.05g,427.04mg,2.2mg,495.85mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
-All Day,Sides,Chocolate-Hazelnut & Seasonal Fresh Fruit Crepe,7.93,351,10.58g,2.88g,0g,48.18mg,312.71mg,55.37g,4.54g,19.71g,8.83g,90.87mg,1.6mg,153.78mg,True,False,False,"soy,gluten,wheat,dairy,eggs"
-All Day,Sides,Whipped Cream & Seasonal Fresh Fruit Belgian Waffle,7.24,866,43.87g,26.49g,0.04g,261.26mg,284.45mg,96.75g,4.47g,38.72g,15.12g,78.24mg,4.39mg,245.52mg,True,False,False,"gluten,wheat,dairy,eggs,alcohol"
-All Day,Sides,Chocolate-Hazelnut & Seasonal Fresh Fruit Belgian Waffle,7.62,948,44.91g,23.86g,0.04g,213.94mg,297.57mg,118.29g,7g,60.97g,17.47g,81.05mg,4.45mg,180.17mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
+All Day,Sides,Croque Monsieur,12.81,739,31.88g,18.37g,0.07g,108.39mg,2019.53mg,73.78g,4.72g,4.43g,34.39g,447.12mg,4.79mg,386.01mg,True,False,False,"dairy,gluten,wheat,alcohol"
+All Day,Sides,Croque Madame,13.85,781,36.5g,18.96g,0.12g,287.82mg,1965.64mg,69.59g,4.44g,4.36g,38.54g,447.49mg,5.38mg,431.2mg,True,False,False,"dairy,gluten,eggs,wheat,alcohol"
+All Day,Sides,Chocolate-Hazelnut & Seasonal Fresh Fruit Crepe,7.93,352,9.84g,2.36g,0g,50.4mg,314.2mg,55.25g,3.71g,19.03g,8.58g,113.16mg,2.16mg,248.5mg,True,False,False,"dairy,gluten,eggs,wheat,soy"
+All Day,Sides,Whipped Cream & Seasonal Fresh Fruit Belgian Waffle,7.24,781,38.99g,26.37g,0.02g,260.93mg,317.73mg,98.6g,4.7g,38.54g,15.43g,94.74mg,4.37mg,241.48mg,True,False,False,"dairy,gluten,eggs,wheat,alcohol"
+All Day,Sides,Chocolate-Hazelnut & Seasonal Fresh Fruit Belgian Waffle,7.62,868,38.69g,22.8g,0.02g,217.61mg,325.92mg,118.38g,5.66g,60.13g,17.29g,115.29mg,5.42mg,344.86mg,True,False,False,"dairy,gluten,eggs,wheat,soy,alcohol"
 All Day,Sides,Waffle with Caramel & Seasonal Fresh Fruit,7.14,839,34.88g,20.27g,0.04g,220.85mg,329.65mg,112.9g,4.19g,52.72g,14.89g,96.68mg,4.33mg,168.31mg,True,False,False,"gluten,wheat,dairy,eggs,alcohol"
-All Day,Sides,Craft Your Own Breakfast Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,False,"soy,gluten,wheat,sesame,dairy,eggs,alcohol"
-All Day,Sides,Create Your Own Breakfast Croissant,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,dairy,soy,eggs,alcohol"
-All Day,Coffee & Tea,Brewed Tea,16.16,0,0g,0g,0g,0mg,18.14mg,0g,0g,0g,0g,13.6mg,0mg,0mg,True,True,False,
-All Day,Coffee & Tea,Hot Chocolate,15.21,379,2.85g,1.68g,0g,7.33mg,475.68mg,71.61g,2.37g,60.48g,16.64g,532.97mg,0.86mg,1027.1mg,True,False,False,"soy,dairy"
+All Day,Sides,Craft Your Own Breakfast Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,False,"gluten,wheat,soy,sesame,dairy,eggs,alcohol"
+All Day,Sides,Create Your Own Breakfast Croissant,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"dairy,gluten,wheat,soy,eggs,alcohol"
+All Day,Coffee & Tea,Brewed Tea,16.16,0,0g,0g,0g,0mg,18.14mg,0g,0g,0g,0g,13.6mg,0mg,11.36mg,True,True,False,
+All Day,Coffee & Tea,Hot Chocolate,15.21,379,2.85g,1.68g,0g,7.33mg,475.68mg,71.61g,2.37g,60.48g,16.64g,532.97mg,0.86mg,1027.1mg,True,False,False,"dairy,soy"
 All Day,Coffee & Tea,Brewed Coffee,17.38,70,0.1g,0.05g,0g,0mg,26.16mg,14.73g,0g,0g,2.36g,41.77mg,0.89mg,691.31mg,True,True,False,
 All Day,Coffee & Tea,Espresso Decaf,2.25,17,0.01g,0.01g,0g,0mg,3.47mg,3.66g,0g,0g,0.56g,8.5mg,0.18mg,168.49mg,True,True,False,
 All Day,Coffee & Tea,Iced Brewed Coffee,16,107,0g,0g,0g,0mg,44.49mg,21.27g,0g,0g,7.07g,6.8mg,0mg,1984.06mg,True,True,False,
 All Day,Coffee & Tea,Nitro Cold Coffee,16,214,0g,0g,0g,0mg,70.88mg,42.54g,0g,0g,14.19g,0mg,0mg,3968.13mg,True,True,False,
-All Day,Coffee & Tea,Chai Tea Latte,15.24,307,0.04g,0g,0g,0.56mg,25.09mg,60.94g,0g,60.98g,0.95g,45.05mg,0mg,44.23mg,True,False,False,dairy
+All Day,Coffee & Tea,Chai Tea Latte,15.24,306,0.04g,0g,0g,0.56mg,25.09mg,60.77g,0g,60.81g,0.95g,45.05mg,0.22mg,45.39mg,True,False,False,dairy
 All Day,Coffee & Tea,Horchata Latte,14.5,480,28.65g,18.41g,0g,114.59mg,96.95mg,43.94g,0.74g,29.43g,5.1g,176.89mg,0.49mg,243.07mg,True,False,False,dairy
 All Day,Coffee & Tea,Americano,16.48,1,0g,0g,0g,0mg,19.66mg,0.14g,0g,0g,0g,13.92mg,0mg,11.02mg,True,True,False,
 All Day,Coffee & Tea,Cappuccino,8.64,61,2.35g,1.49g,0.1g,9.42mg,61.44mg,5.83g,0g,5.97g,3.89g,145.14mg,0.02mg,176.04mg,True,False,False,dairy
 All Day,Coffee & Tea,Café Latte,16.48,117,0.28g,0.19g,0g,6.82mg,148.91mg,17.05g,0g,17.33g,11.49g,418.66mg,0.09mg,541.6mg,True,False,False,dairy
 All Day,Coffee & Tea,Caramel Latte,15.72,500,3.52g,2.01g,0g,13.99mg,162.69mg,94.65g,0g,90.06g,7.66g,304.92mg,0.09mg,382.73mg,True,False,False,dairy
 All Day,Coffee & Tea,Espresso,2.25,1,0.01g,0.01g,0g,0mg,3.03mg,0.08g,0g,0g,0.01g,1.86mg,0.01mg,5.54mg,True,True,False,
-All Day,Coffee & Tea,Mocha Latte,15.73,342,2.76g,1.65g,0g,5.08mg,434.57mg,66.2g,2.36g,54.79g,12.84g,399.7mg,0.85mg,862.94mg,True,False,False,"soy,dairy"
+All Day,Coffee & Tea,Mocha Latte,15.73,342,2.76g,1.65g,0g,5.08mg,434.57mg,66.2g,2.36g,54.79g,12.84g,399.7mg,0.85mg,862.94mg,True,False,False,"dairy,soy"
 All Day,Coffee & Tea,Vanilla Latte,15.73,378,0.22g,0.13g,0g,5.08mg,113.14mg,70.79g,0g,70.93g,8.6g,314.91mg,0.09mg,408.93mg,True,False,False,dairy
 All Day,Coffee & Tea,White Chocolate Latte,14.13,307,0.2g,0.12g,0g,8.65mg,232.53mg,65.84g,0g,63.8g,13.46g,491.09mg,0.08mg,580.56mg,True,False,False,dairy
-All Day,CAKES & TARTS,Oatmeal Raisin Cookie,4.14,469,18.01g,10.21g,0g,65.01mg,227.71mg,71.42g,4.07g,34.06g,7.79g,32.21mg,2.49mg,229.98mg,True,False,True,"gluten,wheat,dairy,eggs"
-All Day,CAKES & TARTS,Chocolate Chip Cookie,4,482,23.08g,13.99g,0.01g,88.68mg,184.7mg,47.33g,2.84g,44.15g,7.24g,12.87mg,3.75mg,98.6mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
+All Day,CAKES & TARTS,Oatmeal Raisin Cookie,4.14,472,18.17g,10.22g,0g,65.03mg,342.02mg,71.17g,4.25g,36.19g,7.55g,31.54mg,2.45mg,237.8mg,True,False,True,"dairy,gluten,eggs,wheat"
+All Day,CAKES & TARTS,Chocolate Chip Cookie,4,482,23.06g,13.98g,0g,88.34mg,266.49mg,66.67g,2.84g,44.14g,5.35g,12.89mg,3.75mg,99mg,True,False,False,"dairy,gluten,eggs,wheat,soy,alcohol"
 All Day,CAKES & TARTS,S'mores Tart,3.62,364,23.51g,14.78g,0g,82.52mg,69.88mg,44.8g,2.99g,33.6g,4.81g,37.7mg,1.35mg,160.03mg,True,False,False,"soy,gluten,peanuts,wheat,sesame,dairy,eggs"
-All Day,CAKES & TARTS,Fudgy Brownie,1.83,192,10.91g,2.22g,0.03g,0.01mg,109.31mg,22.49g,1.83g,13.47g,2.78g,16.09mg,1.77mg,166.25mg,True,True,False,"soy,gluten,wheat,alcohol"
-All Day,CAKES & TARTS,Red Velvet Cake,6.06,898,55.87g,14.46g,0g,109.94mg,559.23mg,84.65g,1.49g,55.85g,9.55g,56.9mg,2.49mg,203.88mg,False,False,False,"gluten,wheat,dairy,eggs,alcohol"
-All Day,PASTRIES & VERRINES,Chocolate Croissant,2.89,344,18.47g,11.88g,0g,39.58mg,316.65mg,36.94g,2.64g,13.19g,7.92g,31.66mg,2.64mg,50.14mg,True,False,True,"soy,gluten,wheat,dairy,eggs"
-All Day,PASTRIES & VERRINES,Croissant,2.99,262,6.5g,3.6g,0g,15.38mg,369.39mg,43.51g,1.31g,8.45g,6.97g,46.75mg,0.47mg,92.92mg,False,False,True,"gluten,wheat,dairy"
+All Day,CAKES & TARTS,Fudgy Brownie,1.83,191,11g,2.2g,0.03g,0.01mg,144.68mg,22.48g,1.75g,13.47g,2.85g,22.15mg,1.86mg,182.32mg,True,True,False,"gluten,wheat,soy,alcohol"
+All Day,CAKES & TARTS,Red Velvet Cake,6.06,869,55.18g,14.34g,0.15g,109.99mg,756.85mg,87.1g,1.84g,54.91g,8.84g,63.56mg,2.44mg,165.85mg,False,False,False,"dairy,gluten,eggs,wheat,alcohol"
+All Day,PASTRIES & VERRINES,Chocolate Croissant,2.89,344,18.47g,11.88g,0g,39.58mg,316.65mg,36.94g,2.64g,13.19g,7.92g,31.66mg,2.64mg,50.14mg,True,False,True,"dairy,gluten,eggs,wheat,soy"
+All Day,PASTRIES & VERRINES,Croissant,2.99,240,4.65g,3.46g,0g,15.36mg,506.37mg,43.9g,1.76g,8.3g,7.6g,33.07mg,2.44mg,43.78mg,False,False,True,"dairy,gluten,wheat"
 All Day,PASTRIES & VERRINES,Cinnamon Raisin Bagel,,271,1.2g,0g,0g,0mg,376.5mg,57.7g,2.4g,8.2g,9.4g,82.4mg,3.1mg,129.4mg,False,False,False,"soy,gluten,wheat"
 All Day,PASTRIES & VERRINES,Everything Cheese Bagel,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,False,False,False,"soy,gluten,wheat,sesame,dairy"
 All Day,PASTRIES & VERRINES,Everything Jalapeno Cheese Bagel,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,False,False,False,"soy,gluten,wheat,sesame,dairy"
-All Day,PASTRIES & VERRINES,Everything Bagels,1.33,111,1.11g,0g,0g,0mg,256.56mg,21.23g,1.33g,1.77g,3.98g,44.24mg,1.28mg,35.39mg,True,True,False,"soy,gluten,wheat,sesame"
-All Day,PASTRIES & VERRINES,Banana Walnut Muffin,7.35,803,57.68g,7.17g,0.12g,125.42mg,354.3mg,60.99g,2.31g,38.12g,14.58g,158.2mg,2.73mg,256.98mg,True,False,True,"gluten,wheat,eggs"
-All Day,PASTRIES & VERRINES,Blueberry Muffin,7.2,686,45.74g,7.34g,0.14g,128.6mg,355.33mg,60.89g,1.67g,35.43g,9.55g,147.04mg,2.24mg,147.06mg,True,False,True,"gluten,wheat,dairy,eggs"
-All Day,PASTRIES & VERRINES,Lemon Muffin,7.03,710,48.15g,6.93g,0.14g,136.91mg,457.98mg,61.15g,1.53g,37.19g,10.44g,184.9mg,2.39mg,175.4mg,True,False,False,"gluten,wheat,eggs"
-All Day,PASTRIES & VERRINES,Red Velvet Cake,6.06,898,55.87g,14.46g,0g,109.94mg,559.23mg,84.65g,1.49g,55.85g,9.55g,56.9mg,2.49mg,203.88mg,False,False,False,"gluten,wheat,dairy,eggs,alcohol"
+All Day,PASTRIES & VERRINES,Everything Bagels,1.33,111,1.11g,0g,0g,0mg,256.56mg,21.23g,1.33g,1.77g,3.98g,44.24mg,1.28mg,35.39mg,True,True,False,"gluten,wheat,soy,sesame"
+All Day,PASTRIES & VERRINES,Banana Walnut Muffin,7.35,796,57.55g,7.04g,0.12g,125.52mg,357.71mg,61.37g,2.31g,38.04g,14.73g,158.83mg,2.71mg,258.08mg,True,False,True,"gluten,eggs,wheat"
+All Day,PASTRIES & VERRINES,Blueberry Muffin,7.2,665,45.1g,7.2g,0.12g,128.7mg,359.14mg,60.93g,1.39g,36.96g,9.67g,145.31mg,2.16mg,144.96mg,True,False,True,"dairy,gluten,eggs,wheat"
+All Day,PASTRIES & VERRINES,Lemon Muffin,7.03,708,48.03g,6.81g,0.14g,137.03mg,510.69mg,62.73g,1.22g,38.51g,10.56g,181.47mg,2.35mg,174.18mg,True,False,False,"gluten,eggs,wheat"
+All Day,PASTRIES & VERRINES,Red Velvet Cake,6.06,869,55.18g,14.34g,0.15g,109.99mg,756.85mg,87.1g,1.84g,54.91g,8.84g,63.56mg,2.44mg,165.85mg,False,False,False,"dairy,gluten,eggs,wheat,alcohol"
 All Day,PASTRIES & VERRINES,Maple Pecan Danish,3.3,433,27.57g,11.99g,0g,29.97mg,137.86mg,40.76g,1.2g,13.18g,4.8g,83.91mg,0.12mg,83.91mg,True,False,False,"wheat,dairy,eggs"
 All Day,PASTRIES & VERRINES,Praline Eclair,3.26,196,17.17g,9.4g,0g,30.66mg,31.53mg,18.95g,2.43g,15.78g,2.33g,45.68mg,0.88mg,110.88mg,True,False,False,"soy,gluten,peanuts,wheat,sesame,dairy,eggs,alcohol"
-All Day,PASTRIES & VERRINES,Apple Turnover,4,292,14.04g,7.01g,0g,0mg,280.75mg,37.09g,1g,0g,5.01g,0mg,1.44mg,0mg,True,False,True,"soy,gluten,wheat"
+All Day,PASTRIES & VERRINES,Apple Turnover,4,342,21.05g,10.03g,0g,0mg,270.72mg,35.09g,1g,11.02g,5.01g,10.03mg,1.61mg,70.19mg,True,False,True,"gluten,wheat"
 All Day,PASTRIES & VERRINES,Peach Cobbler,7.08,260,9.23g,5.74g,0g,24.43mg,24.05mg,58.05g,1.91g,39.84g,3.21g,6.9mg,0.76mg,200.06mg,True,False,False,"gluten,wheat,dairy"
 All Day,PASTRIES & VERRINES,Pumpkin Chia Pudding w/ Cloud Cream,6.22,238,14.34g,10.54g,0.02g,0mg,10.91mg,25.99g,6.03g,16.25g,2.24g,71.2mg,1.16mg,353.63mg,True,False,False,dairy
 All Day,PASTRIES & VERRINES,Strawberry Hibiscus Lemonade,20,312,0.62g,0.06g,0g,0mg,16.21mg,81.58g,4.14g,74.83g,1.47g,38.38mg,0.91mg,332.71mg,True,True,False,
@@ -52,48 +52,48 @@ All Day,Kombucha on Tap,Pink Lady Apple Kombucha,16.68,0,0g,0g,0g,0mg,0mg,0g,0g,
 All Day,Kombucha on Tap,Pomegranate Kombucha,16,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,False,
 All Day,Kombucha on Tap,Passion Fruit Tangerine Kombucha,16,0,0,0,0Cholesterol,0,0,0,0,0,0,0,0,0,True,True,False,
 All Day,Kombucha on Tap,BUILD AND GO BREAKFAST YOGURT,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,False,"dairy,gluten,wheat"
-All Day,Kombucha on Tap,Build and Go Frozen Yogurt,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,False,"gluten,wheat,dairy,eggs,soy"
-All Day,Kombucha on Tap,Craft Your Own Salad,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,fish,soy,alcohol,eggs,dairy"
-All Day,Kombucha on Tap,Craft Your Own Pizza,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,dairy,soy,eggs"
+All Day,Kombucha on Tap,Build and Go Frozen Yogurt,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,False,"dairy,gluten,eggs,wheat,soy"
+All Day,Kombucha on Tap,Craft Your Own Salad,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"fish,soy,alcohol,eggs,gluten,wheat,dairy"
+All Day,Kombucha on Tap,Craft Your Own Pizza,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,dairy,eggs,soy"
 All Day,Market Entrées,Fresh Fruit Cup,11,139,0.62g,0.09g,0g,0mg,12.47mg,34.88g,3.43g,28.49g,2.18g,30.33mg,0.94mg,517.42mg,True,True,False,
-All Day,Market Entrées,Vegan Muesli,12.72,730,36.23g,27.65g,0g,0mg,8.26mg,94.99g,12.94g,43.37g,10.2g,129.06mg,4.4mg,1141.27mg,True,True,False,gluten
-All Day,Market Entrées,Bircher Muesli w/ Nuts,8.86,543,14.74g,2.23g,0.05g,7.86mg,33.37mg,87.81g,9.39g,38.82g,20.39g,150.99mg,3.57mg,641.08mg,True,False,False,"gluten,dairy"
-All Day,Market Entrées,Spiced Apple Caramel Parfait,15.12,866,24.68g,14.4g,0.09g,72.97mg,250.03mg,141.06g,3.56g,101.21g,21.55g,291.72mg,1.5mg,415.35mg,True,False,False,"gluten,wheat,dairy"
-All Day,Market Entrées,Blueberry Strudel Parfait,12.08,466,14.65g,8.66g,0.1g,44.27mg,64.47mg,63.24g,4.9g,30.61g,21.43g,223.04mg,1.78mg,345.21mg,True,False,False,"gluten,wheat,dairy"
-All Day,Market Entrées,Cheese & Cracker Protein Box,11.6,850,51.42g,23.31g,0g,296.02mg,850.87mg,71.19g,6.87g,31.1g,31.66g,416.66mg,3.42mg,542.55mg,True,False,False,"soy,gluten,wheat,sesame,dairy,eggs,alcohol"
-All Day,Market Entrées,Apple & Peanut Butter Box,9.66,480,32.12g,5.97g,0g,0mg,299.95mg,36.36g,7.34g,24.7g,14.24g,11.23mg,0.96mg,353.86mg,True,True,False,"soy,peanuts"
+All Day,Market Entrées,Vegan Muesli,12.72,747,38.14g,27.72g,0g,0mg,30.25mg,93.05g,13.19g,40.56g,14.17g,143.12mg,9.45mg,1146.28mg,True,True,False,"gluten,wheat"
+All Day,Market Entrées,Bircher Muesli w/ Nuts,8.86,544,15.39g,2.31g,0.05g,7.86mg,32.14mg,87.16g,9.44g,41.23g,19.89g,148.53mg,3.31mg,644.77mg,True,False,False,"dairy,gluten,wheat"
+All Day,Market Entrées,Spiced Apple Caramel Parfait,15.12,865,24.85g,14.44g,0.09g,72.97mg,249.04mg,141.02g,3.51g,101.43g,21.47g,291.38mg,1.41mg,417.36mg,True,False,False,"dairy,gluten,wheat"
+All Day,Market Entrées,Blueberry Strudel Parfait,12.08,461,15.13g,8.66g,0.1g,44.27mg,61.56mg,62.11g,3.94g,36.05g,21.33g,216.7mg,1.47mg,338.46mg,True,False,False,"dairy,gluten,wheat"
+All Day,Market Entrées,Cheese & Cracker Protein Box,11.6,838,49.88g,22.39g,0g,296.02mg,905.52mg,71.38g,6.94g,31.99g,31.01g,423.69mg,3.81mg,567.38mg,True,False,False,"dairy,gluten,eggs,wheat,soy,sesame,alcohol"
+All Day,Market Entrées,Apple & Peanut Butter Box,9.66,780,58.51g,11.72g,0.08g,0mg,484.57mg,49.72g,9.04g,30.64g,25.49g,66.78mg,2.14mg,807.49mg,True,True,False,
 All Day,Market Entrées,Chia Pudding Parfait,14.13,717,52.15g,39.61g,0.04g,0mg,6.05mg,56.91g,15.86g,37.89g,5.65g,205.98mg,3.48mg,773.05mg,False,False,False,
 All Day,Market Entrées,"Prosciutto, Melon & Burrata",12.53,398,23.44g,11.43g,0g,40.48mg,2978.93mg,29.33g,2.45g,18.93g,19.92g,35.9mg,0.82mg,621.28mg,False,False,False,"gluten,wheat,dairy,alcohol"
-All Day,Market Sandwiches,Peanut Butter & Strawberry Preserves Sandwich,6,493,25.4g,8.42g,0g,53.5mg,402.97mg,56.17g,2.69g,29.9g,11.44g,28.36mg,0.78mg,178.01mg,True,False,False,"soy,gluten,peanuts,wheat,dairy,eggs"
-All Day,Market Sandwiches,Caprese Sandwich,14.14,569,9.78g,1.28g,0.04g,1.12mg,1389.33mg,103.05g,4.17g,7.78g,15.71g,42.81mg,1.56mg,409.02mg,True,False,False,"gluten,wheat"
-All Day,Market Sandwiches,Egg Salad Sandwich,12,524,27.72g,5.37g,0g,313.37mg,992.65mg,48.36g,3.54g,2.18g,19.39g,108.49mg,3.47mg,608mg,True,False,False,"soy,gluten,wheat,eggs,alcohol"
-All Day,Market Sandwiches,Chicken Salad Sandwich,11,479,18.33g,2.34g,0g,44.04mg,1032.44mg,50.81g,4.15g,2.46g,24.06g,114.92mg,3.37mg,626.05mg,False,False,False,"soy,gluten,wheat,eggs"
-All Day,Market Sandwiches,Chipotle Turkey Club Sandwich,15.46,1249,68.58g,17.79g,0.31g,119.1mg,3039.44mg,108.19g,7.41g,8.06g,48.42g,236.45mg,1.84mg,758.39mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
-All Day,Market Sandwiches,Ultimate BLT Sandwich,11.75,1049,65.23g,26.61g,0g,151.12mg,3096.97mg,56.21g,4.26g,8.33g,54.48g,129.37mg,2mg,353.65mg,False,False,False,"soy,gluten,wheat,eggs"
-All Day,Market Sandwiches,The Study Sandwich,13.48,795,21.44g,6.92g,0.34g,78.06mg,2822.61mg,101.98g,3.94g,6.61g,44.06g,293.22mg,1.49mg,688.16mg,False,False,False,"soy,gluten,wheat,dairy,alcohol"
-All Day,Market Sandwiches,Tuna Salad Croissant Sandwich,11.95,679,30.52g,6.94g,0g,112.65mg,2134.66mg,51.38g,2.85g,9.14g,45.86g,144.56mg,4.3mg,837.06mg,False,False,False,"fish,soy,gluten,wheat,dairy,eggs,alcohol"
-All Day,Market Sandwiches,Ham & Swiss Croissant Sandwich,8.91,650,40.15g,12.25g,0.28g,87.95mg,1261.31mg,46.81g,1.99g,10.43g,25.45g,296.59mg,0.81mg,429.81mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
+All Day,Market Sandwiches,Peanut Butter & Strawberry Preserves Sandwich,6,581,35.14g,11.17g,0.05g,53.47mg,585.77mg,63.14g,3.74g,32.76g,17.36g,49.84mg,2.35mg,373.12mg,True,False,False,"dairy,gluten,eggs,wheat"
+All Day,Market Sandwiches,Caprese Sandwich,14.14,848,27.94g,15.15g,0g,60.72mg,2171.21mg,107.01g,6.05g,6.97g,39.36g,465.53mg,6.01mg,376.35mg,True,False,False,"dairy,gluten,wheat"
+All Day,Market Sandwiches,Egg Salad Sandwich,12,513,26.9g,5.75g,0g,312.35mg,1163.24mg,48.84g,4.08g,1.94g,20.24g,97.23mg,5.92mg,545.49mg,True,False,False,"gluten,eggs,wheat,soy,alcohol"
+All Day,Market Sandwiches,Chicken Salad Sandwich,11,470,17.46g,2.52g,0g,43.33mg,1348.85mg,51.27g,4.74g,2.28g,24.94g,103.89mg,5.8mg,565.74mg,False,False,False,"gluten,eggs,wheat,soy"
+All Day,Market Sandwiches,Chipotle Turkey Club Sandwich,15.46,1227,65.95g,17.97g,0g,113.49mg,3557.75mg,110.38g,9.29g,8.15g,48.2g,214.02mg,6.18mg,437.28mg,False,False,False,"dairy,gluten,eggs,wheat,soy"
+All Day,Market Sandwiches,Ultimate BLT Sandwich,11.75,1028,62g,24.81g,0g,153.58mg,3259.34mg,57.04g,4.56g,8.03g,54.11g,70.2mg,2.96mg,264.87mg,False,False,False,"dairy,gluten,eggs,wheat,soy"
+All Day,Market Sandwiches,The Study Sandwich,13.48,818,22.39g,8.02g,0g,79.55mg,3362.67mg,105.73g,6.57g,5.81g,44.17g,288.41mg,6.46mg,359.14mg,False,False,False,"dairy,gluten,wheat,alcohol"
+All Day,Market Sandwiches,Tuna Salad Croissant Sandwich,11.95,642,28.96g,7.59g,0g,111.09mg,2240.13mg,51.79g,3.32g,9.01g,46.5g,135.72mg,6.5mg,787.92mg,False,False,False,"dairy,gluten,eggs,wheat,fish,soy,alcohol"
+All Day,Market Sandwiches,Ham & Swiss Croissant Sandwich,8.91,643,42.19g,14.29g,0g,94.31mg,1357.69mg,48g,3.21g,9.22g,25.76g,305.9mg,3.36mg,356.18mg,False,False,False,"dairy,gluten,eggs,wheat,soy"
 All Day,Market Sandwiches,Pesto Turkey Bacon Wrap,11.52,755,51g,7.9g,0g,65.43mg,1589.43mg,46.72g,2.81g,3.2g,29.91g,186.11mg,3.59mg,704.59mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
 All Day,Market Sandwiches,Vegan Chicken Caesar Wrap,11.18,753,43.18g,6.3g,0g,0mg,1705.21mg,68.14g,7g,7.32g,26.26g,227.49mg,4.56mg,556.52mg,True,True,False,"soy,gluten,wheat,alcohol"
-All Day,Market Salads,Chicken Caesar Salad,11,1023,88.96g,11.31g,0g,110.25mg,588.71mg,10.69g,2.71g,1.62g,40.61g,156.66mg,1.93mg,393.43mg,False,False,False,"fish,soy,gluten,wheat,dairy,eggs"
-All Day,Market Salads,Tarragon Chicken Salad,9.51,416,21.37g,2.1g,0g,61.01mg,856.31mg,28.89g,4.93g,5.47g,25.82g,83.92mg,2.21mg,488.85mg,False,False,False,"soy,gluten,wheat,sesame,eggs"
-All Day,Market Salads,Louie Shrimp & Avocado Salad,14.72,757,60.41g,8.89g,0g,339.31mg,792.89mg,32.29g,8.51g,6.26g,26.24g,107.43mg,2.46mg,1053.39mg,False,False,False,"fish,soy,shellfish,gluten,wheat,sesame,eggs"
-All Day,Market Salads,Cucumber Dill & Salmon Salad,16,680,53.6g,6.62g,0g,70.75mg,947.36mg,15.06g,3.72g,6.35g,29.3g,115.14mg,2.18mg,1053.39mg,False,False,False,"fish,alcohol"
-All Day,Market Salads,Tuna Salad,8.21,424,24.59g,3.42g,0g,99.76mg,1801.53mg,7.26g,1.21g,0.49g,39.52g,95.25mg,3.7mg,709.13mg,False,False,False,"fish,soy,eggs,alcohol"
+All Day,Market Salads,Chicken Caesar Salad,11,584,42.95g,9.32g,0g,108.1mg,594.26mg,10.72g,2.77g,1.75g,40.93g,182.78mg,2.12mg,367.68mg,False,False,False,"dairy,gluten,eggs,wheat,fish,soy"
+All Day,Market Salads,Tarragon Chicken Salad,9.51,407,21.53g,2.56g,0g,60.1mg,1046.79mg,28.89g,4.93g,5.47g,25.82g,82.74mg,2.21mg,488.85mg,False,False,False,"gluten,eggs,wheat,soy,sesame"
+All Day,Market Salads,Louie Shrimp & Avocado Salad,14.72,730,60.79g,10.22g,0g,336.64mg,747.21mg,32.79g,8.97g,6.51g,26.24g,104.09mg,2.34mg,1039.45mg,False,False,False,"gluten,eggs,wheat,fish,soy,sesame,shellfish"
+All Day,Market Salads,Cucumber Dill & Salmon Salad,16,645,53.6g,6.62g,0.14g,70.75mg,1300.91mg,15.01g,3.72g,6.26g,29.3g,102.67mg,2.13mg,1053.39mg,False,False,False,"fish,alcohol"
+All Day,Market Salads,Tuna Salad,8.21,409,24.91g,4.21g,0g,98.2mg,1770.41mg,7.26g,1.21g,0.49g,39.52g,95.25mg,3.93mg,709.13mg,False,False,False,"eggs,fish,soy,alcohol"
 All Day,Market Salads,Vegan Chicken Caesar Salad,13.07,561,39.04g,1.7g,0g,0mg,1129.65mg,22.74g,5.78g,6.7g,19.04g,88.93mg,4.67mg,517.26mg,True,True,False,"soy,gluten,wheat,alcohol"
-All Day,Market Salads,Pepper Steak Salad,12.8,815,56.27g,11.36g,0.07g,133.58mg,1203.81mg,28.99g,6.06g,17.74g,51.26g,229.47mg,5.8mg,1100.63mg,False,False,False,"dairy,alcohol"
+All Day,Market Salads,Pepper Steak Salad,12.8,855,56.27g,11.28g,0.07g,133.58mg,1203.81mg,40.38g,7.51g,29.28g,51.26g,235.31mg,5.8mg,1120.07mg,False,False,False,"dairy,alcohol"
 All Day,Market Beverages,Standard Beverage,,0,0,0,0Cholesterol,0,0,0,0,0Includes,0,0,0,0,False,False,False,
 All Day,Market Beverages,Premium Beverage,,0,0,0,0Cholesterol,0,0,0,0,0Includes,0,0,0,0,False,False,False,
-All Day,Sides,Sea Salt Kettle Chips,1.52,231,13g,1.5g,0g,0mg,180mg,25g,2g,0g,3g,0mg,0mg,0mg,True,True,False,
+All Day,Sides,Sea Salt Kettle Chips,1.52,216,12.29g,1.54g,0g,0mg,353.21mg,24.57g,1.54g,0g,3.07g,12.29mg,0mg,660.35mg,True,True,False,
 All Day,Sides,BBQ Kettle Chips,1.5,213,12.11g,1.51g,0g,0mg,302.86mg,25.74g,1.51g,1.51g,3.03g,7.57mg,0.61mg,575.42mg,True,True,False,
-All Day,Sides,Smartfood White Cheddar Popcorn,1.5,243,15.14g,3.03g,0g,7.57mg,302.86mg,22.71g,3.03g,3.03g,4.54g,54.51mg,0.45mg,151.43mg,True,False,False,dairy
+All Day,Sides,Smartfood White Cheddar Popcorn,1.5,567,35.33g,7.07g,0g,7.07mg,706.66mg,53g,7.07g,7.07g,10.6g,141.33mg,1.06mg,353.33mg,True,False,False,dairy
 All Day,Sides,Apple,5,74,0.24g,0.04g,0g,0mg,1.42mg,19.55g,3.4g,14.71g,0.37g,8.5mg,0.17mg,151.51mg,True,True,False,
 All Day,Sides,Banana,5,126,0.47g,0.16g,0g,0mg,1.42mg,32.34g,3.68g,17.32g,1.54g,7.08mg,0.37mg,506.93mg,True,True,False,
 All Day,Sides,Oranges,5,67,0.17g,0.03g,0g,0mg,0mg,16.64g,3.4g,13.24g,1.33g,56.64mg,0.14mg,256.3mg,True,True,False,
 All Day,Sides,Orange Juice,8,107,0.27g,0.05g,0g,0mg,0mg,26.64g,5.44g,21.2g,2.13g,90.68mg,0.23mg,410.33mg,True,True,False,
 All Day,Sides,Apple Juice,8,104,0.29g,0.05g,0g,0mg,9.07mg,25.62g,0.45g,21.81g,0.23g,18.14mg,0.27mg,228.97mg,True,True,False,
-All Day,Sides,Lowfat Milk,8,96,2.2g,1.43g,0g,11.34mg,99.75mg,11.31g,0g,11.79g,7.64g,283.38mg,0.07mg,340.05mg,True,False,False,dairy
+All Day,Sides,Lowfat Milk,8,96,1.84g,1.11g,0g,10.99mg,117.39mg,11.74g,0g,10.99g,7.35g,278.8mg,0mg,374.17mg,True,False,False,dairy
 All Day,Sides,Chocolate Milk,8,171,2.36g,1.41g,0g,13.6mg,226.7mg,27.43g,0g,26.52g,10.38g,378.59mg,0.68mg,0mg,True,False,False,dairy
 All Day,Sides,Nonfat Milk,8,77,0.18g,0.11g,0g,4.53mg,95.21mg,11.24g,0g,11.54g,7.64g,276.57mg,0.07mg,353.65mg,True,False,False,dairy
 All Day,Sides,Soy Milk,8,103,4.51g,0.48g,0g,0mg,113.35mg,7.82g,0.91g,5.74g,6.66g,317.38mg,1.11mg,319.65mg,True,True,False,soy
-All Day,Sides,Assorted Cereal Cups,1.94,193,1.03g,0g,0g,0mg,199.01mg,46.67g,4.8g,19.22g,3.43g,0mg,0mg,281.36mg,True,True,False,"wheat,dairy"
+All Day,Sides,Assorted Cereal Cups,1.94,193,1.03g,0g,0g,0mg,199.01mg,46.67g,4.8g,19.22g,3.43g,0mg,0mg,281.36mg,True,True,False,"dairy,wheat"
