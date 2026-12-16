@@ -1,5 +1,5 @@
 Meal,Station,Food Name,Ounces,Calories,Total Fat,Saturated Fat,Trans Fat,Cholesterol,Sodium,Total Carbohydrate,Dietary Fiber,Sugars,Protein,Calcium,Iron,Potassium,is_vegetarian,is_vegan,is_halal,allergens
-All Day,Breakfast Bowl,Breakfast Bowl,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"eggs,dairy"
+All Day,The Griddler,The Griddler,8.72,235,44.73g,8.72g,0g,236.8mg,2658.72mg,14.53g,3.21g,42.7g,13.81g,327.01mg,13.07mg,384.66mg,False,False,False,"soy,dairy,eggs"
 All Day,Ham & Swiss Sandwich,Ham & Swiss Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,soy,eggs"
 All Day,Roasted Turkey & Provolone Sandwich,Roasted Turkey & Provolone Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,alcohol"
 All Day,Chicken Pesto Sandwich,Chicken Pesto Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat"
@@ -41,7 +41,7 @@ All Day,Chocolate Chip Cookie,Chocolate Chip Cookie,4,482,23.06g,13.98g,0g,88.34
 All Day,Oatmeal Raisin Cookie,Oatmeal Raisin Cookie,4.14,472,18.17g,10.22g,0g,65.03mg,342.02mg,71.17g,4.25g,36.19g,7.55g,31.54mg,2.45mg,237.8mg,True,False,True,"gluten,wheat,dairy,eggs"
 All Day,Sea Salt Kettle Chips,Sea Salt Kettle Chips,1.52,216,12.29g,1.54g,0g,0mg,353.21mg,24.57g,1.54g,0g,3.07g,12.29mg,0mg,660.35mg,True,True,False,
 All Day,BBQ Kettle Chips,BBQ Kettle Chips,1.5,213,12.11g,1.51g,0g,0mg,302.86mg,25.74g,1.51g,1.51g,3.03g,7.57mg,0.61mg,575.42mg,True,True,False,
-All Day,Smartfood White Cheddar Popcorn,Smartfood White Cheddar Popcorn,1.5,567,35.33g,7.07g,0g,7.07mg,706.66mg,53g,7.07g,7.07g,10.6g,141.33mg,1.06mg,353.33mg,True,False,False,dairy
+All Day,Smartfood White Cheddar Popcorn,Smartfood White Cheddar Popcorn,1,162,10.07g,2.01g,0g,4.03mg,201.43mg,15.11g,2.01g,2.01g,3.02g,40.29mg,0.3mg,100.72mg,True,False,False,dairy
 All Day,Baked Lays Potato Chips,Baked Lays Potato Chips,1.13,151,4.99g,1g,0g,0mg,149.53mg,21.93g,1g,1.99g,1.99g,9.97mg,0.3mg,279.13mg,True,True,False,soy
 All Day,Jalapeno Kettle Chips,Jalapeno Kettle Chips,1.5,213,13.12g,1.51g,0g,0mg,333.14mg,25.24g,2.02g,1.01g,3.03g,7.07mg,0.71mg,575.42mg,True,False,False,dairy
 All Day,Banana,Banana,5,126,0.47g,0.16g,0g,0mg,1.42mg,32.34g,3.68g,17.32g,1.54g,7.08mg,0.37mg,506.93mg,True,True,False,
