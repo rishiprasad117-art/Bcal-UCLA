@@ -1,37 +1,41 @@
 Meal,Station,Food Name,Ounces,Calories,Total Fat,Saturated Fat,Trans Fat,Cholesterol,Sodium,Total Carbohydrate,Dietary Fiber,Sugars,Protein,Calcium,Iron,Potassium,is_vegetarian,is_vegan,is_halal,allergens
-Lunch,LA Street Food,LA Street Food,0.1,0,0g,0g,0g,0mg,0.11mg,0g,0g,0g,0g,0.08mg,0mg,0mg,False,False,False,
-Lunch,Pork Torta Ahogada,Pork Torta Ahogada,10.1,387,14.57g,5.12g,0.11g,58.5mg,927.49mg,38.12g,2.2g,3.69g,23.07g,85.12mg,1.14mg,505.49mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
-Lunch,Jackfruit Torta Ahogada,Jackfruit Torta Ahogada,9,285,7.24g,2.24g,0.03g,8.03mg,831.56mg,45.95g,3.06g,10.38g,8.64g,97.92mg,1.35mg,408.89mg,True,False,False,"soy,gluten,wheat,dairy,eggs"
-Lunch,Chicken Pibil Nachos w/ Jalapeno Cheese Sauce,Chicken Pibil Nachos w/ Jalapeno Cheese Sauce,8.19,570,24.63g,4.55g,1.02g,71.28mg,1208.17mg,58.88g,12.79g,0.56g,27.6g,274.99mg,4.53mg,778.93mg,False,False,False,"soy,gluten,wheat,dairy"
-Lunch,Guacamole Nachos,Guacamole Nachos,6.42,509,23.68g,4.07g,1g,3.8mg,1027.55mg,60.74g,14.02g,0.93g,13.9g,257.84mg,4.06mg,706.95mg,True,False,False,"soy,gluten,wheat,dairy"
-Lunch,Garlic Chicken Pizza,Garlic Chicken Pizza,3.94,299,17.14g,4.13g,0.06g,24.21mg,484.13mg,25.43g,1.27g,0.78g,11.05g,113.31mg,1.69mg,49.3mg,False,False,False,"dairy,gluten,wheat"
-Lunch,Three Cheese & Tomato Pizza,Three Cheese & Tomato Pizza,3.34,276,16.55g,3.84g,0.05g,14.59mg,387.61mg,23.06g,0.94g,0.49g,8.12g,90.03mg,0.38mg,83.7mg,True,False,False,"gluten,wheat,dairy"
-Lunch,Pepperoni Deluxe Pizza,Pepperoni Deluxe Pizza,4.14,319,19.99g,5.42g,0.05g,25.79mg,640.59mg,24.49g,1.44g,0.79g,9.71g,100.35mg,1.84mg,140.92mg,False,False,False,"dairy,gluten,wheat"
+Lunch,Brunch,Brunch,0.1,0,0g,0g,0g,0mg,0.11mg,0g,0g,0g,0g,0.08mg,0mg,0mg,False,False,False,
+Lunch,French Toast,French Toast,2.48,174,3.59g,1.99g,0.01g,47.13mg,892.82mg,31.38g,0.72g,4.89g,6.23g,70.19mg,1.87mg,71.84mg,True,False,False,"soy,gluten,wheat,sesame,dairy,eggs"
+Lunch,Maple Flavored Syrup,Maple Flavored Syrup,1,78,0g,0g,0g,0mg,70.5mg,19.74g,0g,10.58g,0g,0mg,0mg,0mg,True,True,False,
+Lunch,Scrambled Eggs,Scrambled Eggs,3.29,157,11.13g,3.07g,0.01g,337.73mg,136.44mg,1.94g,0g,0g,11.58g,57.98mg,1.55mg,125.67mg,True,False,False,eggs
+Lunch,Fried Eggs,Fried Eggs,1.87,95,7.69g,1.92g,0.02g,186.5mg,67.82mg,0g,0g,0g,6.78g,33.91mg,0.9mg,67.82mg,True,False,False,eggs
+Lunch,Scrambled Egg Whites,Scrambled Egg Whites,3.28,65,2.27g,0.16g,0g,0mg,153.17mg,0.94g,0g,0.22g,9.24g,7.25mg,0.04mg,153.17mg,True,False,False,eggs
+Lunch,Pork Sausage,Pork Sausage,2,289,28.74g,10.45g,0g,47.89mg,435.38mg,0g,0g,0g,7.84g,0mg,0.31mg,78.37mg,False,False,False,
+Lunch,Buttery Hash Browns,Buttery Hash Browns,3.16,84,4.05g,3.97g,0g,17mg,257.75mg,17.55g,1.7g,0.82g,1.62g,6.83mg,0.47mg,389.12mg,True,False,False,dairy
+Lunch,Tomatillo Salsa,Tomatillo Salsa,1.95,21,0.01g,0g,0g,0mg,457.4mg,4g,0.08g,1.9g,0.08g,1.31mg,0.04mg,11.48mg,True,True,False,
+Lunch,Shrimp Scampi Pizza,Shrimp Scampi Pizza,3.35,294,17.54g,4.36g,0g,29.65mg,474.03mg,22.96g,0.84g,0.16g,9.51g,116.06mg,0.47mg,80.49mg,False,False,False,"fish,gluten,wheat,dairy"
+Lunch,Margherita Pizza,Margherita Pizza,3.39,285,17.66g,3.8g,0.06g,14.93mg,665.46mg,23.79g,1.27g,0.33g,8.54g,112.99mg,1.66mg,49.32mg,True,False,False,"dairy,gluten,wheat"
+Lunch,Pepperoni Pizza,Pepperoni Pizza,3.55,315,20.02g,5.45g,0.05g,25.95mg,642.31mg,23.54g,1.2g,0.29g,9.46g,98.39mg,1.78mg,105.94mg,False,False,False,"dairy,gluten,wheat"
 Lunch,Bruin Burger,Bruin Burger,8.61,449,19.52g,5.71g,0g,77.2mg,769.09mg,35.09g,2.27g,4.83g,31.94g,77.54mg,4.88mg,554.1mg,False,False,True,"gluten,eggs,wheat,soy,sesame"
 Lunch,Bruin Cheeseburger,Bruin Cheeseburger,9.14,500,23.96g,8.29g,0g,92mg,1394.27mg,35.82g,2.28g,4.84g,34.14g,144.37mg,4.9mg,583.73mg,False,False,True,"dairy,gluten,eggs,wheat,soy,sesame"
 Lunch,LA Hot Chicken Sandwich,LA Hot Chicken Sandwich,9.16,522,22.66g,6.57g,0g,41.74mg,1597.5mg,65.99g,2.8g,17.55g,21.37g,78.66mg,1.92mg,378.57mg,False,False,False,"dairy,gluten,eggs,wheat,soy,sesame"
-Lunch,Hot Dog Beef Olvera,Hot Dog Beef Olvera,7.2,570,43.53g,15.32g,1g,72.58mg,1343.58mg,28.78g,2.18g,4.94g,17.14g,70.91mg,1.49mg,132.25mg,False,False,False,"soy,wheat,sesame,dairy,eggs"
-Lunch,Nashville Hot Fish Sandwich,Nashville Hot Fish Sandwich,8.01,523,23.31g,2.66g,0g,50.39mg,1746.99mg,60.2g,3.56g,7.95g,20.91g,96.88mg,3.45mg,440.15mg,False,False,False,"soy,gluten,wheat,sesame,eggs"
+Lunch,Maple Bacon Breakfast Burger,Maple Bacon Breakfast Burger,7.45,467,31.6g,8.97g,0g,282.75mg,613.29mg,7.01g,1.41g,0.57g,37.79g,100.02mg,4.71mg,626.25mg,False,False,False,"dairy,gluten,eggs,wheat,soy,sesame"
+Lunch,D.F.C.,D.F.C.,7.56,572,32.34g,4.78g,0g,36.09mg,971.85mg,51.73g,2.63g,4.78g,20.73g,67.69mg,1.88mg,338.56mg,False,False,False,"gluten,eggs,wheat,soy,sesame"
 Lunch,Beyond Burger,Beyond Burger,7.63,394,16.32g,2.08g,11.03g,0mg,667.91mg,39.35g,1.56g,4.82g,26.46g,130.2mg,7.2mg,446.37mg,True,True,False,"soy,gluten,wheat,sesame"
-Lunch,Curly Fries,Curly Fries,4,214,10.66g,2.66g,0g,0mg,559.84mg,26.66g,2.66g,1.34g,2.66g,26.66mg,1.44mg,346.56mg,True,True,False,"soy,gluten,wheat"
-Lunch,Mexican Style Deviled Shrimp (Camarones a la Diabla),Mexican Style Deviled Shrimp (Camarones a la Diabla),3.03,64,1.4g,0.2g,0.01g,63.71mg,420.15mg,4.96g,0.4g,2.63g,7.3g,32.54mg,0.22mg,87.03mg,False,False,False,fish
-Lunch,Mexican Rice,Mexican Rice,2.33,200,1.73g,0.23g,0.01g,0mg,202.22mg,40.74g,1.11g,0.52g,3.92g,37.9mg,1.72mg,124.83mg,True,True,False,
-Lunch,Boston Baked Lentils,Boston Baked Lentils,5.99,163,1.19g,0.07g,0g,0mg,268.26mg,28.27g,4.58g,2.16g,10.62g,19.45mg,2.78mg,312.96mg,False,False,False,
-Lunch,Boston Clam Chowder,Boston Clam Chowder,6,157,7.72g,4.86g,0g,33.03mg,1129.92mg,14.04g,1.24g,1.92g,6.7g,21.78mg,1.07mg,179.13mg,False,False,False,"fish,soy,shellfish,gluten,wheat,dairy,eggs,alcohol"
-Lunch,Broccoli Cheddar Soup,Broccoli Cheddar Soup,6,385,31.74g,20.4g,0.05g,118.73mg,545.16mg,13.79g,0.63g,4.28g,8.5g,322.75mg,0.43mg,237.1mg,True,False,False,"soy,gluten,wheat,dairy"
-Lunch,Pan Roasted Mushrooms with Onions,Pan Roasted Mushrooms with Onions,2.8,35,1.51g,0.13g,0.01g,0mg,107.28mg,4.39g,1.05g,2.03g,2.07g,10.19mg,0.43mg,218.61mg,True,True,False,
+Lunch,French Fries,French Fries,4,163,4.04g,1.35g,0g,0mg,377.66mg,26.98g,2.7g,1.35g,2.7g,0mg,0.49mg,391.16mg,True,True,False,soy
+Lunch,Honey Lime Chicken Thighs,Honey Lime Chicken Thighs,3.26,123,3.83g,0.75g,0g,72.94mg,311.86mg,5.27g,0.08g,4.67g,15.54g,2.55mg,0.04mg,8.89mg,False,False,False,"gluten,wheat,soy"
+Lunch,Garlic Flavored Rice,Garlic Flavored Rice,3.25,105,1.94g,0.19g,0.01g,0mg,217.06mg,19.57g,0.59g,0.5g,1.84g,20.52mg,0.79mg,54.8mg,True,True,False,
+Lunch,Garbanzo Picadillo,Garbanzo Picadillo,2.99,60,1.68g,0.08g,0.01g,0mg,259.58mg,8.96g,1.66g,3.46g,2.26g,12.68mg,0.41mg,178.6mg,True,True,False,
+Lunch,Chicken Tortilla Soup,Chicken Tortilla Soup,6.05,179,4.71g,0.82g,0g,26.84mg,207.38mg,26.76g,2.3g,15.56g,9.51g,35.75mg,1.15mg,396.53mg,False,False,False,
+Lunch,Potato Dumpling Soup,Potato Dumpling Soup,6,149,9.49g,5.95g,0.14g,27.73mg,284.21mg,13.19g,1.46g,3.23g,3.11g,68.87mg,1mg,206.57mg,True,False,False,"gluten,wheat,dairy,eggs"
+Lunch,Roasted Brussels Sprouts,Roasted Brussels Sprouts,2.15,35,1.14g,0.1g,0.01g,0mg,59mg,5.4g,2.29g,1.32g,2.03g,25.4mg,0.85mg,234.25mg,True,True,False,
+Lunch,Roasted Cauliflower,Roasted Cauliflower,3.37,52,3.4g,0.35g,0.01g,0mg,110.3mg,4.99g,2g,1.75g,1.82g,23.24mg,0.45mg,282.49mg,True,True,False,
 Lunch,Roasted Fingerling Potato,Roasted Fingerling Potato,1.11,27,0.27g,0.03g,0g,0mg,29.78mg,5.59g,0.67g,0.26g,0.71g,7.12mg,0.3mg,132.96mg,True,True,False,
-Lunch,Garlicky Green Beans,Garlicky Green Beans,2.22,29,0.38g,0.05g,0g,0mg,7.73mg,5.85g,1.65g,1.92g,1.4g,31.29mg,0.68mg,142.65mg,True,True,False,
 Lunch,Ranch Dressing,Ranch Dressing,1.01,112,12.79g,2.18g,0g,11.08mg,186.65mg,0.62g,0g,0.62g,0.43g,15.8mg,0.01mg,19.65mg,True,False,False,"dairy,eggs,soy"
 Lunch,Caesar Salad Dressing,Caesar Salad Dressing,2,302,34.83g,6.15g,0g,28.37mg,254.17mg,0.89g,0.02g,0.36g,1.3g,30.26mg,0.07mg,11.17mg,False,False,False,"fish,soy,dairy,eggs"
 Lunch,Grilled Rosemary Chicken Breast,Grilled Rosemary Chicken Breast,4,165,3.34g,0.02g,0g,65.1mg,86.9mg,0.27g,0.05g,0.05g,26.08g,1.57mg,0.02mg,3.67mg,False,False,False,
 Lunch,Watermelon,Watermelon,1,9,0.04g,0.01g,0g,0mg,0.28mg,2.13g,0.11g,1.75g,0.17g,1.97mg,0.07mg,31.58mg,True,True,False,
 Lunch,Pineapple,Pineapple,1,15,0.03g,0g,0g,0mg,0.28mg,3.7g,0.39g,2.78g,0.15g,3.67mg,0.08mg,30.74mg,True,True,False,
 Lunch,Cantaloupe,Cantaloupe,1,10,0.05g,0.01g,0g,0mg,4.51mg,2.3g,0.25g,2.22g,0.24g,2.54mg,0.06mg,75.29mg,True,True,False,
-Lunch,Twinkie Cake,Twinkie Cake,2.05,315,20.31g,5.02g,0.06g,22.79mg,182.53mg,33.94g,0.65g,22.28g,2.89g,20.64mg,0.85mg,52.36mg,True,False,False,"soy,gluten,peanuts,wheat,sesame,dairy,eggs,alcohol"
-Lunch,Sugar Cookies,Sugar Cookies,1.3,180,10.65g,6.52g,0g,33.36mg,16.97mg,18.98g,0.44g,7.78g,2.14g,5.05mg,0.7mg,11.43mg,True,False,False,"gluten,wheat,dairy,eggs,alcohol"
-Lunch,Cherry Almond Crumble Pie,Cherry Almond Crumble Pie,3.2,226,11.37g,3.02g,0g,0mg,170.55mg,27.11g,1.99g,10.72g,3.52g,30.27mg,0.66mg,111.07mg,True,True,False,"soy,gluten,peanuts,wheat,dairy,alcohol"
-Lunch,Almond Fudge Bar,Almond Fudge Bar,2.26,268,13.75g,8.03g,0g,24.79mg,19.69mg,38.31g,1.98g,28.31g,4.21g,62.28mg,2.05mg,146.86mg,True,False,False,"soy,gluten,wheat,dairy,eggs,alcohol"
-Lunch,Chocolate Cream Mousse,Chocolate Cream Mousse,4.07,413,33.06g,21.96g,0g,129.8mg,105.64mg,22.3g,2.01g,13.49g,3.66g,84.13mg,1.93mg,376.64mg,False,False,False,dairy
-Lunch,Chocolate Tres Leches Cake,Chocolate Tres Leches Cake,5.16,459,24.43g,12.51g,0.03g,109.81mg,287.6mg,50.76g,0.54g,39.27g,7.81g,154.97mg,0.42mg,180.63mg,True,False,False,"soy,gluten,wheat,sesame,dairy,eggs,alcohol"
+Lunch,Red Velvet Cupcake,Red Velvet Cupcake,3.83,538,34.51g,10.13g,0.09g,73.96mg,450.71mg,52.2g,1.05g,33.46g,5.4g,39.45mg,1.4mg,99.24mg,False,False,False,"dairy,gluten,eggs,wheat,alcohol"
+Lunch,Double Chocolate Cookie,Double Chocolate Cookie,1.3,166,8.48g,3.24g,0g,0mg,95.77mg,22.23g,1.21g,13.73g,1.99g,4.61mg,1.29mg,86.15mg,True,False,False,"gluten,wheat,soy,alcohol"
+Lunch,Banana Cream Pie,Banana Cream Pie,4.04,256,13.63g,9.75g,0g,42.19mg,169.21mg,31.59g,0.27g,16.44g,3.21g,47.24mg,0.19mg,98.13mg,True,False,False,"dairy,gluten,eggs,wheat,soy,peanuts,alcohol"
+Lunch,Magic Bar,Magic Bar,1.48,2656,8.06g,4.49g,0g,14.16mg,64.54mg,22.76g,1.4g,15.24g,2.72g,48mg,0.47mg,96.07mg,True,False,False,"dairy,gluten,wheat,soy"
+Lunch,Chocolate Cherry Crisp,Chocolate Cherry Crisp,4.8,221,7.86g,3.18g,0g,0mg,73.64mg,40.13g,2.79g,27.89g,2.62g,17.42mg,1.58mg,152.03mg,True,True,True,"gluten,wheat,soy"
+Lunch,Banana Bread Pudding,Banana Bread Pudding,6.53,414,23.68g,14.62g,0.31g,202.3mg,187.37mg,42.59g,0.41g,29.58g,8.07g,137.73mg,1.18mg,209.79mg,True,False,True,"dairy,gluten,eggs,wheat,soy,sesame"
 Lunch,Yogurt Bar,Yogurt Bar,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,False,"dairy,gluten,wheat"
