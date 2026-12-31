@@ -1,5 +1,5 @@
 Meal,Station,Food Name,Ounces,Calories,Total Fat,Saturated Fat,Trans Fat,Cholesterol,Sodium,Total Carbohydrate,Dietary Fiber,Sugars,Protein,Calcium,Iron,Potassium,is_vegetarian,is_vegan,is_halal,allergens
-All Day,The Griddler,The Griddler,8.72,235,44.73g,8.72g,0g,236.8mg,2658.72mg,14.53g,3.21g,42.7g,13.81g,327.01mg,13.07mg,384.66mg,False,False,False,"soy,dairy,eggs"
+All Day,Bruin Waffle Plate,Bruin Waffle Plate,8.58,441,36.39g,14.15g,0g,395.96mg,1082.99mg,66.2g,0.73g,31.82g,28.78g,67.63mg,2.36mg,373.77mg,False,False,False,"gluten,wheat,dairy,eggs,alcohol"
 All Day,Ham & Swiss Sandwich,Ham & Swiss Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,soy,eggs"
 All Day,Roasted Turkey & Provolone Sandwich,Roasted Turkey & Provolone Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,alcohol"
 All Day,Chicken Pesto Sandwich,Chicken Pesto Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat"
