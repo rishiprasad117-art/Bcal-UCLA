@@ -1,5 +1,5 @@
 Meal,Station,Food Name,Ounces,Calories,Total Fat,Saturated Fat,Trans Fat,Cholesterol,Sodium,Total Carbohydrate,Dietary Fiber,Sugars,Protein,Calcium,Iron,Potassium,is_vegetarian,is_vegan,is_halal,allergens
-All Day,Bruin Waffle Plate,Bruin Waffle Plate,8.58,441,36.39g,14.15g,0g,395.96mg,1082.99mg,66.2g,0.73g,31.82g,28.78g,67.63mg,2.36mg,373.77mg,False,False,False,"gluten,wheat,dairy,eggs,alcohol"
+All Day,"Bacon, Egg, & Tator Tot Burrito","Bacon, Egg, & Tator Tot Burrito",11,581,52.43g,18.61g,0g,461.81mg,1731.31mg,53.99g,2.81g,1.4g,40.86g,268.59mg,4.43mg,655.26mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
 All Day,Ham & Swiss Sandwich,Ham & Swiss Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,soy,eggs"
 All Day,Roasted Turkey & Provolone Sandwich,Roasted Turkey & Provolone Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat,alcohol"
 All Day,Chicken Pesto Sandwich,Chicken Pesto Sandwich,,0,0g,0g,0g,0mg,0mg,0g,0g,0g,0g,0mg,0mg,0mg,True,True,True,"gluten,wheat"
@@ -27,6 +27,7 @@ All Day,Formaggi,Formaggi,10.75,800,42.87g,13.8g,0.12g,64.78mg,977.45mg,70.96g,3
 All Day,Genova,Genova,12.5,861,36.03g,19.2g,0.04g,148.45mg,1106.48mg,72.81g,3.26g,1.63g,59.66g,519.55mg,6.06mg,239.19mg,False,False,False,"gluten,wheat,dairy"
 All Day,Margherita,Margherita,12.05,806,42.93g,13.8g,0.1g,64.75mg,978.88mg,72.43g,4.37g,3.18g,36.64g,463.42mg,5.94mg,255.13mg,True,False,False,"gluten,wheat,dairy"
 All Day,Carnivora,Carnivora,13,915,46.82g,22.33g,0g,148.58mg,1812.2mg,75.34g,3.98g,2.87g,41.52g,386.56mg,6.48mg,446.46mg,False,False,False,"soy,gluten,wheat,dairy,eggs"
+All Day,Tuesday - Tiramisu,Tuesday - Tiramisu,9.97,1011,80.99g,52.8g,0g,596.87mg,89.58mg,66.87g,4.69g,49.61g,23.48g,264.42mg,7.06mg,725.8mg,True,False,False,"soy,gluten,wheat,dairy,eggs"
 All Day,Breyers® Chocolate Ice Cream,Breyers® Chocolate Ice Cream,4,225,11.86g,7.91g,0g,32.94mg,65.87mg,27.67g,1.31g,26.35g,3.95g,131.75mg,1.97mg,329.36mg,False,False,False,dairy
 All Day,Breyers® Cookies N Cream Ice Cream,Breyers® Cookies N Cream Ice Cream,16,1080,34.01g,22.68g,0g,56.69mg,850.31mg,136.55g,4.9g,119.04g,17.01g,453.5mg,2.45mg,736.94mg,False,False,False,"soy,gluten,wheat,dairy"
 All Day,ICE CREAM BREYERS REESES PINT,ICE CREAM BREYERS REESES PINT,16,1007,65.49g,30.25g,0g,125.98mg,579.48mg,95.73g,5.03g,90.7g,10.07g,453.5mg,0mg,705.46mg,False,False,False,"peanuts,dairy"
